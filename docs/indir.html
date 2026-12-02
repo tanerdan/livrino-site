@@ -31,10 +31,10 @@ small{display:block;margin-top:18px;color:#E6CFCB}
 /* Taner 21.11: Instagram/TikTok içi tarayıcı play.google.com'u açamıyor → Android'de Play Store uygulamasını doğrudan aç.
    Taner 22.11 (sosyal rapor): ?k=ig|tt|yt|... kaynağı Play referrer'ına (UTM) aktarılır; Play Console edinim raporunda kaynak görünür. */
 (function(){
-  var izinli={ig:'instagram',tt:'tiktok',yt:'youtube',q:'quora',x:'x',fb:'facebook',ogr:'ogretmen',site:'site',qr:'qr'};
+  var izinli={ig:'instagram',tt:'tiktok',yt:'youtube',q:'quora',x:'x',fb:'facebook',ogr:'ogretmen',site:'site',qr:'qr',dz:'dizin',ads:'ads'};
   var k=(new URLSearchParams(location.search).get('k')||'').toLowerCase();
   var kaynak=izinli[k]||'site';
-  var ref='utm_source='+kaynak+'&utm_medium='+(kaynak==='site'?'web':'social')+'&utm_campaign=organik';
+  var ref='utm_source='+kaynak+'&utm_medium='+(kaynak==='site'?'web':(kaynak==='dizin'?'referral':'social'))+'&utm_campaign=organik';
   var id='com.livrino.app';
   var web='https://play.google.com/store/apps/details?id='+id+'&referrer='+encodeURIComponent(ref);
   var btn=document.getElementById('git');
