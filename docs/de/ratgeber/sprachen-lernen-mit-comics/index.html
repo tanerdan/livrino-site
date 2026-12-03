@@ -51,6 +51,24 @@ nav.dil{font:600 .9375rem/1 var(--baslik)}
 nav.dil a{color:var(--balon);opacity:.8;text-decoration:none;display:inline-block;padding:10px 7px}
 nav.dil a:hover{opacity:1;text-decoration:underline}
 nav.dil a[aria-current]{opacity:1;box-shadow:inset 0 -2px 0 var(--okra)}
+header.top{flex-wrap:wrap}.ust-sag{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:0 10px}
+a.ogr{color:var(--balon);font:700 .9375rem/1 var(--baslik);text-decoration:none;display:inline-block;padding:10px 8px;
+border:1.5px solid rgba(255,252,246,.45);border-radius:999px}
+a.ogr:hover{border-color:var(--okra);text-decoration:underline}a.ogr[aria-current]{border-color:var(--okra)}
+html{scroll-behavior:smooth}h2[id]{scroll-margin-top:16px}
+nav.ic ol{list-style:none;margin:0;padding:0}
+nav.ic a{display:block;padding:6px 0 6px 12px;border-left:2px solid var(--cizgi);color:var(--murekkep);text-decoration:none;
+font:500 .9375rem/1.35 var(--baslik)}
+nav.ic a:hover{color:var(--bordo);text-decoration:underline}
+nav.ic a[aria-current]{border-left-color:var(--bordo);color:var(--bordo);font-weight:700}
+.ic-b{font:700 .8125rem/1.3 var(--baslik);letter-spacing:.06em;text-transform:uppercase;color:var(--soluk);margin:0 0 8px}
+.ic-yan{display:none}
+nav.ic-dar details{border:1px solid var(--cizgi);border-radius:8px;background:var(--balon);padding:0 14px;margin:0 0 24px}
+nav.ic-dar summary{font:700 1rem/1.3 var(--baslik);padding:12px 30px 12px 0}
+nav.ic-dar ol{padding:0 0 12px}
+@media (min-width:1100px){.ic-dar,.ic-dar-kap{display:none}
+.ic-yan{display:block;position:absolute;top:36px;bottom:64px;left:20px;width:240px}
+.ic-yan .ic-ic{position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto;padding-right:6px}}
 footer{background:var(--bordo-koyu);color:#E6CFCB;font:400 .9375rem/1.6 var(--baslik)}
 footer .kap{max-width:1160px;margin:0 auto;padding:22px 20px 28px;display:flex;flex-wrap:wrap;gap:6px 20px}
 footer a{color:var(--balon)}footer .ph{max-width:1160px;margin:0 auto;padding:0 20px 26px}footer .ph img{display:block}
@@ -82,6 +100,7 @@ ul.liste .b span[lang]{color:var(--murekkep)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 main{max-width:800px;margin:0 auto;padding:36px 20px 64px}
+@media (min-width:1100px){main.ic-var{position:relative;max-width:1100px;padding-left:300px}}
 main p,main li{max-width:66ch}
 h1{font-size:clamp(2rem,1.4rem + 2.6vw,3rem);margin:.1em 0 .4em}
 h1 small{display:block;font:italic 400 1.25rem/1.4 var(--govde);letter-spacing:0;color:var(--soluk);margin-top:8px}
@@ -122,19 +141,21 @@ main>ul:not(.liste){padding-left:1.2em}
 </head>
 <body>
 <a class="atla" href="#icerik">Zum Inhalt</a>
-<header class="top"><a class="logo" href="/de/">Livr<i>ino</i></a><nav class="dil" aria-label="Sprache"><a href="/rehber/cizgi-romanla-dil-ogrenmek/" hreflang="tr" lang="tr">TR</a><a href="/en/guide/learn-languages-with-comics/" hreflang="en" lang="en">EN</a><a href="/de/ratgeber/sprachen-lernen-mit-comics/" hreflang="de" lang="de" aria-current="page">DE</a><a href="/es/guia/aprender-idiomas-con-comics/" hreflang="es" lang="es">ES</a></nav></header>
-<main id="icerik">
+<header class="top"><a class="logo" href="/de/">Livr<i>ino</i></a><div class="ust-sag"><a class="ogr" href="/de/ratgeber/livrino-fuer-lehrkraefte/">Lehrkräfte</a><nav class="dil" aria-label="Sprache"><a href="/rehber/cizgi-romanla-dil-ogrenmek/" hreflang="tr" lang="tr">TR</a><a href="/en/guide/learn-languages-with-comics/" hreflang="en" lang="en">EN</a><a href="/de/ratgeber/sprachen-lernen-mit-comics/" hreflang="de" lang="de" aria-current="page">DE</a><a href="/es/guia/aprender-idiomas-con-comics/" hreflang="es" lang="es">ES</a></nav></div></header>
+<main id="icerik" class="ic-var">
 <h1>Sprachen lernen mit Comics: warum es funktioniert und wie es geht</h1>
+<nav class="ic ic-yan" aria-label="Inhalt"><div class="ic-ic"><p class="ic-b">Inhalt</p><ol><li><a href="#warum-comics-funktionieren">Warum Comics funktionieren</a></li><li><a href="#schritt-fuer-schritt-so-liest-du-einen-comic-in-einer">Schritt für Schritt: So liest du einen Comic in einer Fremdsprache</a></li><li><a href="#warum-klassiker">Warum Klassiker?</a></li><li><a href="#worauf-du-achten-solltest">Worauf du achten solltest</a></li><li><a href="#beispiel-ein-satz-drei-niveaus">Beispiel: ein Satz, drei Niveaus</a></li><li><a href="#haeufige-fragen">Häufige Fragen</a></li><li><a href="#weiterlesen">Weiterlesen</a></li></ol></div></nav>
+<nav class="ic ic-dar" aria-label="Inhalt"><details><summary>Inhalt</summary><ol><li><a href="#warum-comics-funktionieren">Warum Comics funktionieren</a></li><li><a href="#schritt-fuer-schritt-so-liest-du-einen-comic-in-einer">Schritt für Schritt: So liest du einen Comic in einer Fremdsprache</a></li><li><a href="#warum-klassiker">Warum Klassiker?</a></li><li><a href="#worauf-du-achten-solltest">Worauf du achten solltest</a></li><li><a href="#beispiel-ein-satz-drei-niveaus">Beispiel: ein Satz, drei Niveaus</a></li><li><a href="#haeufige-fragen">Häufige Fragen</a></li><li><a href="#weiterlesen">Weiterlesen</a></li></ol></details></nav>
 <p class="ust">Kurz gesagt</p>
 <p>Ja: Comics gehören zu den wirksamsten Lesehilfen beim Sprachenlernen. Die Bilder lassen dich unbekannte Wörter aus dem Zusammenhang erschließen, und kurze Sprechblasen teilen den Text in handliche Stücke. Am meisten bringt es, wenn du einen Text auf deinem Niveau mit Audio liest, in kurzen und regelmäßigen Einheiten.</p>
-<h2>Warum Comics funktionieren</h2>
+<h2 id="warum-comics-funktionieren">Warum Comics funktionieren</h2>
 <ul>
 <li><b>Das Bild wirkt wie ein Wörterbuch.</b> Kennst du das Wort „stick“ in „he picked up the stick“ nicht, zeigt dir die Zeichnung, was der Mann in der Hand hält. Ein Wort, das du selbst erschlossen hast, bleibt länger hängen als eines aus dem Wörterbuch.</li>
 <li><b>Der Text kommt in kleinen Stücken.</b> Eine Seite Fließtext kann abschrecken; eine Sprechblase hat meist nur ein, zwei Sätze. Jede Blase ist ein kleiner Erfolg, und kleine Erfolge halten dich beim Lesen.</li>
 <li><b>Gesprochene Sprache steht im Vordergrund.</b> Comics bestehen großenteils aus Dialogen: Man fragt, widerspricht, grüßt, streitet. Genau diese Wendungen brauchst du im Alltag.</li>
 <li><b>Gesichter tragen den Ton.</b> Du siehst, ob eine Figur wütend, überrascht oder spöttisch ist, und erfasst so die Stimmung eines Satzes, manchmal sogar seine Ironie.</li>
 </ul>
-<h2>Schritt für Schritt: So liest du einen Comic in einer Fremdsprache</h2>
+<h2 id="schritt-fuer-schritt-so-liest-du-einen-comic-in-einer">Schritt für Schritt: So liest du einen Comic in einer Fremdsprache</h2>
 <ol class="adim">
 <li><b>Wähle dein Niveau.</b> Die erste Folge eine Stufe unter deinem Niveau zu lesen, sorgt für einen entspannten Einstieg. Unsicher? Lies <a href="/de/ratgeber/sprachniveau-a2-b1/">unseren Ratgeber zu A2 und B1</a>.</li>
 <li><b>Erst das Bild, dann die Sprechblase.</b> Das Bild baut die Szene auf, der Satz ergänzt sie. In dieser Reihenfolge trainierst du das Erschließen.</li>
@@ -143,12 +164,12 @@ main>ul:not(.liste){padding-left:1.2em}
 <li><b>Notiere ein paar Wörter pro Folge.</b> Nicht alle; fünf Wörter, die in der Geschichte immer wiederkehren, reichen.</li>
 <li><b>Lies eine Szene ein Niveau höher noch einmal.</b> Du kennst die Handlung schon und kannst dich auf neue Satzmuster konzentrieren.</li>
 </ol>
-<h2>Warum Klassiker?</h2>
+<h2 id="warum-klassiker">Warum Klassiker?</h2>
 <p>Klassiker erzählen starke Geschichten; nicht umsonst werden sie seit Generationen gelesen. Viele kennst du in groben Zügen aus Filmen oder aus der Schule, und das ist in einer Fremdsprache ein echter Vorteil: Ein unbekanntes Wort wirft dich nicht aus der Handlung. Weil die Werke gemeinfrei sind, dürfen sie außerdem frei bearbeitet werden; nur deshalb kannst du dieselbe Szene in mehreren Sprachen und auf mehreren Niveaus lesen.</p>
-<h2>Worauf du achten solltest</h2>
+<h2 id="worauf-du-achten-solltest">Worauf du achten solltest</h2>
 <p>Nicht jeder Comic eignet sich zum Lernen. Seiten voller Slang, Geräuschwörter und winziger Schrift sind am Anfang anstrengend. Wähle einen Text mit klarem Niveau, gut lesbarer Schrift und Audio. Und lies ihn nicht wie einen Film: Wer nur die Bilder anschaut und die Blasen überspringt, versteht die Handlung, lernt aber die Sprache nicht.</p>
 <p>Gute Einstiege sind <a href="/de/lesen/canterville-ghost/">Das Gespenst von Canterville</a> oder das nur zwei Folgen lange <a href="/de/lesen/platon-magara/">Das Höhlengleichnis</a>.</p>
-<h2>Beispiel: ein Satz, drei Niveaus</h2>
+<h2 id="beispiel-ein-satz-drei-niveaus">Beispiel: ein Satz, drei Niveaus</h2>
 <p>Dieselbe Sprechblase aus der ersten Folge von <a href="/de/lesen/platon-magara/">Das Höhlengleichnis</a> (Platon), auf jedem Niveau (Englisch):</p>
 <table class="sev">
 <tr><th>Englisch · Volltext</th><td lang="en">And if the prison had an echo from the wall opposite, they would think the voice came from the passing shadow.</td></tr>
@@ -157,14 +178,14 @@ main>ul:not(.liste){padding-left:1.2em}
 <tr><th>Deutsch · Übersetzung</th><td lang="de">Und hätte das Gefängnis ein Echo von der Gegenwand, sie hielten die Stimme für die des vorbeiziehenden Schattens.</td></tr>
 </table>
 <p>Die B1-Fassung behält den Konditional („would think“), ersetzt aber „the prison … from the wall opposite“ durch das einfachere „the far wall“. Die A2-Fassung bleibt im Präsens und macht den Gedanken der Gefangenen zur direkten Rede: „the shadow is speaking“. Weil das Bild die Höhle und die Wand zeigt, geht auf A2 kaum etwas verloren.</p>
-<h2>Häufige Fragen</h2>
+<h2 id="haeufige-fragen">Häufige Fragen</h2>
 <h3>Helfen Comics wirklich beim Sprachenlernen?</h3>
 <p>Ein Comic ersetzt keinen Sprachkurs, ist aber ein hervorragender Weg, eine Lesegewohnheit aufzubauen und den Wortschatz zu erweitern. Bilder liefern Zusammenhang, kurze Sprechblasen halten das Lesen überschaubar; wer regelmäßig auf seinem Niveau liest, merkt bald Fortschritte.</p>
 <h3>Ab welchem Niveau kann ich Comics in einer Fremdsprache lesen?</h3>
 <p>Wenn du Grundwortschatz und einfache Sätze kennst, also etwa A2, kannst du anfangen. Auch vorher helfen die Bilder, der Handlung zu folgen, aber um aus dem Text selbst zu lernen, ist A2 eine gute Schwelle.</p>
 <h3>Wie viel sollte ich täglich lesen?</h3>
 <p>Kurze, regelmäßige Einheiten bringen mehr als lange, seltene. Eine Folge oder fünfzehn bis zwanzig Minuten am Tag reichen, um eine Gewohnheit aufzubauen.</p>
-<h2>Weiterlesen</h2>
+<h2 id="weiterlesen">Weiterlesen</h2>
 <ul>
 <li><a href="/de/niveau/a2-englisch/">Englisch lesen auf Niveau A2</a></li>
 <li><a href="/de/niveau/a2-spanisch/">Spanisch lesen auf Niveau A2</a></li>
@@ -176,7 +197,16 @@ main>ul:not(.liste){padding-left:1.2em}
 <p><a href="/de/ratgeber/">Alle Ratgeber</a> · <a href="/de/niveau/">Alle Niveau-Seiten</a></p>
 <a class="cta" href="https://play.google.com/store/apps/details?id=com.livrino.app&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dorganik%26utm_content%3Drehber">Livrino bei Google Play laden<small>Gratis · die ersten 2 Folgen jedes Buches offen · Google Play</small></a>
 </main>
-<footer><div class="kap"><a href="/de/lesen/">Bücher</a><a href="/de/hilfe/">Hilfe</a><a href="/gizlilik">Datenschutz</a><a href="/gizlilik#loeschen">Daten löschen lassen</a><a href="/kosullar">Bedingungen</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
+<footer><div class="kap"><a href="/de/lesen/">Bücher</a><a href="/de/hilfe/">Hilfe</a><a href="/de/ratgeber/livrino-fuer-lehrkraefte/">Lehrkräfte</a><a href="/gizlilik">Datenschutz</a><a href="/gizlilik#loeschen">Daten löschen lassen</a><a href="/kosullar">Bedingungen</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
 <script>(function(){if(!/Android/i.test(navigator.userAgent))return;document.querySelectorAll('a.cta,a.rozet').forEach(function(a){var h=a.href,i=h.indexOf('&referrer=');a.href='intent://details?id=com.livrino.app'+(i<0?'':h.slice(i))+'#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url='+encodeURIComponent(h)+';end';});})();</script>
+<script>
+(function(){var n=document.querySelector('nav.ic-yan');if(!n||!('IntersectionObserver' in window))return;
+var a=n.querySelectorAll('a[href^="#"]'),m={},g=[];
+for(var i=0;i<a.length;i++){var h=document.getElementById(decodeURIComponent(a[i].getAttribute('href').slice(1)));if(h){m[h.id]=a[i];g.push(h);}}
+if(!g.length)return;
+function s(){var c=g[0];for(var i=0;i<g.length;i++){if(g[i].getBoundingClientRect().top<window.innerHeight*0.3)c=g[i];}
+for(var j=0;j<a.length;j++)a[j].removeAttribute('aria-current');if(m[c.id])m[c.id].setAttribute('aria-current','location');}
+var o=new IntersectionObserver(s,{rootMargin:'0px 0px -70% 0px'});for(var k=0;k<g.length;k++)o.observe(g[k]);})();
+</script>
 </body>
 </html>
