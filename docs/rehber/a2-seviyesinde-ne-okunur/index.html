@@ -51,6 +51,24 @@ nav.dil{font:600 .9375rem/1 var(--baslik)}
 nav.dil a{color:var(--balon);opacity:.8;text-decoration:none;display:inline-block;padding:10px 7px}
 nav.dil a:hover{opacity:1;text-decoration:underline}
 nav.dil a[aria-current]{opacity:1;box-shadow:inset 0 -2px 0 var(--okra)}
+header.top{flex-wrap:wrap}.ust-sag{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:0 10px}
+a.ogr{color:var(--balon);font:700 .9375rem/1 var(--baslik);text-decoration:none;display:inline-block;padding:10px 8px;
+border:1.5px solid rgba(255,252,246,.45);border-radius:999px}
+a.ogr:hover{border-color:var(--okra);text-decoration:underline}a.ogr[aria-current]{border-color:var(--okra)}
+html{scroll-behavior:smooth}h2[id]{scroll-margin-top:16px}
+nav.ic ol{list-style:none;margin:0;padding:0}
+nav.ic a{display:block;padding:6px 0 6px 12px;border-left:2px solid var(--cizgi);color:var(--murekkep);text-decoration:none;
+font:500 .9375rem/1.35 var(--baslik)}
+nav.ic a:hover{color:var(--bordo);text-decoration:underline}
+nav.ic a[aria-current]{border-left-color:var(--bordo);color:var(--bordo);font-weight:700}
+.ic-b{font:700 .8125rem/1.3 var(--baslik);letter-spacing:.06em;text-transform:uppercase;color:var(--soluk);margin:0 0 8px}
+.ic-yan{display:none}
+nav.ic-dar details{border:1px solid var(--cizgi);border-radius:8px;background:var(--balon);padding:0 14px;margin:0 0 24px}
+nav.ic-dar summary{font:700 1rem/1.3 var(--baslik);padding:12px 30px 12px 0}
+nav.ic-dar ol{padding:0 0 12px}
+@media (min-width:1100px){.ic-dar,.ic-dar-kap{display:none}
+.ic-yan{display:block;position:absolute;top:36px;bottom:64px;left:20px;width:240px}
+.ic-yan .ic-ic{position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto;padding-right:6px}}
 footer{background:var(--bordo-koyu);color:#E6CFCB;font:400 .9375rem/1.6 var(--baslik)}
 footer .kap{max-width:1160px;margin:0 auto;padding:22px 20px 28px;display:flex;flex-wrap:wrap;gap:6px 20px}
 footer a{color:var(--balon)}footer .ph{max-width:1160px;margin:0 auto;padding:0 20px 26px}footer .ph img{display:block}
@@ -82,6 +100,7 @@ ul.liste .b span[lang]{color:var(--murekkep)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 main{max-width:800px;margin:0 auto;padding:36px 20px 64px}
+@media (min-width:1100px){main.ic-var{position:relative;max-width:1100px;padding-left:300px}}
 main p,main li{max-width:66ch}
 h1{font-size:clamp(2rem,1.4rem + 2.6vw,3rem);margin:.1em 0 .4em}
 h1 small{display:block;font:italic 400 1.25rem/1.4 var(--govde);letter-spacing:0;color:var(--soluk);margin-top:8px}
@@ -122,21 +141,23 @@ main>ul:not(.liste){padding-left:1.2em}
 </head>
 <body>
 <a class="atla" href="#icerik">İçeriğe geç</a>
-<header class="top"><a class="logo" href="/">Livr<i>ino</i></a><nav class="dil" aria-label="Dil"><a href="/rehber/a2-seviyesinde-ne-okunur/" hreflang="tr" lang="tr" aria-current="page">TR</a><a href="/en/guide/what-to-read-at-a2/" hreflang="en" lang="en">EN</a><a href="/de/ratgeber/was-lesen-auf-a2/" hreflang="de" lang="de">DE</a><a href="/es/guia/que-leer-en-nivel-a2/" hreflang="es" lang="es">ES</a></nav></header>
-<main id="icerik">
+<header class="top"><a class="logo" href="/">Livr<i>ino</i></a><div class="ust-sag"><a class="ogr" href="/rehber/ogretmenler-icin-livrino/">Öğretmenler</a><nav class="dil" aria-label="Dil"><a href="/rehber/a2-seviyesinde-ne-okunur/" hreflang="tr" lang="tr" aria-current="page">TR</a><a href="/en/guide/what-to-read-at-a2/" hreflang="en" lang="en">EN</a><a href="/de/ratgeber/was-lesen-auf-a2/" hreflang="de" lang="de">DE</a><a href="/es/guia/que-leer-en-nivel-a2/" hreflang="es" lang="es">ES</a></nav></div></header>
+<main id="icerik" class="ic-var">
 <h1>A2 seviyesinde ne okunur? Başlangıç için kısa klasikler</h1>
+<nav class="ic ic-yan" aria-label="İçindekiler"><div class="ic-ic"><p class="ic-b">İçindekiler</p><ol><li><a href="#a2-okuru-icin-iyi-bir-metnin-dort-ozelligi">A2 okuru için iyi bir metnin dört özelliği</a></li><li><a href="#a2-de-neleri-sonraya-birakmali">A2&#x27;de neleri sonraya bırakmalı?</a></li><li><a href="#adim-adim-a2-de-bir-kitabi-bitirmek">Adım adım: A2&#x27;de bir kitabı bitirmek</a></li><li><a href="#bilmedigin-kelimeyle-ne-yapmali">Bilmediğin kelimeyle ne yapmalı?</a></li><li><a href="#a2-icin-kitap-onerileri">A2 için kitap önerileri</a></li><li><a href="#ornek-ayni-cumle-uc-seviye">Örnek: aynı cümle, üç seviye</a></li><li><a href="#sik-sorulan-sorular">Sık sorulan sorular</a></li><li><a href="#ilgili-sayfalar">İlgili sayfalar</a></li></ol></div></nav>
+<nav class="ic ic-dar" aria-label="İçindekiler"><details><summary>İçindekiler</summary><ol><li><a href="#a2-okuru-icin-iyi-bir-metnin-dort-ozelligi">A2 okuru için iyi bir metnin dört özelliği</a></li><li><a href="#a2-de-neleri-sonraya-birakmali">A2&#x27;de neleri sonraya bırakmalı?</a></li><li><a href="#adim-adim-a2-de-bir-kitabi-bitirmek">Adım adım: A2&#x27;de bir kitabı bitirmek</a></li><li><a href="#bilmedigin-kelimeyle-ne-yapmali">Bilmediğin kelimeyle ne yapmalı?</a></li><li><a href="#a2-icin-kitap-onerileri">A2 için kitap önerileri</a></li><li><a href="#ornek-ayni-cumle-uc-seviye">Örnek: aynı cümle, üç seviye</a></li><li><a href="#sik-sorulan-sorular">Sık sorulan sorular</a></li><li><a href="#ilgili-sayfalar">İlgili sayfalar</a></li></ol></details></nav>
 <p class="ust">Kısa cevap</p>
 <p>A2 seviyesinde en iyi seçim kısa, seviyeye uyarlanmış ve hikâyesini az çok bildiğin metinlerdir: sadeleştirilmiş klasikler, resimli hikâyeler ve diyalog ağırlıklı kısa öyküler. Özgün romanlar bu seviyede genellikle ağır gelir. Metni sesli kayıtla okumak ve her gün kısa bir bölüm bitirmek, A2'den B1'e geçişin en rahat yoludur.</p>
-<h2>A2 okuru için iyi bir metnin dört özelliği</h2>
+<h2 id="a2-okuru-icin-iyi-bir-metnin-dort-ozelligi">A2 okuru için iyi bir metnin dört özelliği</h2>
 <ul>
 <li><b>Kısa.</b> Bir oturumda bitebilen bölümler, bütün bir kitabı bitirebileceğin duygusunu verir. Uzun bölümler A2'de dikkati dağıtır.</li>
 <li><b>Seviyeye uyarlanmış.</b> Cümleler kısa, kelimeler gündelik olmalı. Sayfada bilmediğin kelime çok fazlaysa okuma bir bulmacaya dönüşür.</li>
 <li><b>Tanıdık.</b> Konusunu bildiğin bir hikâye, bilinmeyen kelimeleri bağlamdan tahmin etmeni kolaylaştırır. Klasiklerin en büyük avantajı budur.</li>
 <li><b>Destekli.</b> Resim ve ses, metnin tek başına taşıyamadığını taşır: resim kelimeyi, ses telaffuzu açıklar.</li>
 </ul>
-<h2>A2'de neleri sonraya bırakmalı?</h2>
+<h2 id="a2-de-neleri-sonraya-birakmali">A2'de neleri sonraya bırakmalı?</h2>
 <p>Özgün dildeki uzun romanlar, gazete köşe yazıları ve argo dolu diziler A2 okurunu çabuk yorar. Bunlar kötü metinler değildir, yalnızca şimdilik erkendir; onları B1 ya da B2 için hedef olarak sakla. Şiir de A2'de zorlayıcıdır, çünkü kelimeler çoğu zaman gündelik anlamlarının dışında kullanılır.</p>
-<h2>Adım adım: A2'de bir kitabı bitirmek</h2>
+<h2 id="adim-adim-a2-de-bir-kitabi-bitirmek">Adım adım: A2'de bir kitabı bitirmek</h2>
 <ol class="adim">
 <li><b>Kitabı seç.</b> İki üç bölümlük kısa bir eserle ya da konusunu bildiğin bir klasikle başla.</li>
 <li><b>Bölümün önce resimlerine göz at.</b> Ne olacağını kabaca görmek, okurken kaybolmanı önler.</li>
@@ -144,9 +165,9 @@ main>ul:not(.liste){padding-left:1.2em}
 <li><b>Bölüm sonunda üç beş kelime yaz.</b> En çok tekrar edenleri seç ve ertesi gün yeni bölüme başlamadan onlara bir göz at.</li>
 <li><b>Kitabı bitirince bir sahneyi B1'de oku.</b> Ne kadar ilerlediğini en net böyle görürsün.</li>
 </ol>
-<h2>Bilmediğin kelimeyle ne yapmalı?</h2>
+<h2 id="bilmedigin-kelimeyle-ne-yapmali">Bilmediğin kelimeyle ne yapmalı?</h2>
 <p>A2'de her sayfada bilmediğin kelimeler olacak; bu çok normaldir. Önce cümlenin geri kalanına ve resme bak; çoğu zaman anlamı kabaca çıkarırsın. Kelime hikâye için önemsizse geç. Önemliyse ve birkaç kez karşına çıktıysa, o zaman çevirisine bak ve not al. Böylece sözlük okumanın önüne geçmez, yalnızca gerektiğinde yardım eder.</p>
-<h2>A2 için kitap önerileri</h2>
+<h2 id="a2-icin-kitap-onerileri">A2 için kitap önerileri</h2>
 <ul>
 <li><a href="/oku/platon-magara/">Mağara</a>: yalnızca iki bölüm; kısa ama üzerine uzun uzun düşündüren bir başlangıç.</li>
 <li><a href="/oku/canterville-ghost/">Canterville Hayaleti</a> (Oscar Wilde): kısa, komik, bol diyalog.</li>
@@ -155,7 +176,7 @@ main>ul:not(.liste){padding-left:1.2em}
 <li><a href="/oku/die-verwandlung/">Dönüşüm</a> (Kafka): neredeyse tek bir oda ve sürekli tekrar eden kelimeler.</li>
 </ul>
 <p>Bu kitapların hepsi İngilizce, Almanca ve İspanyolca A2 sürümüyle okunabilir. Dile göre listeler için <a href="/seviye/a2-ingilizce/">A2 seviyesinde İngilizce okuma metinleri</a>, <a href="/seviye/a2-almanca/">A2 seviyesinde Almanca okuma metinleri</a> ve <a href="/seviye/a2-ispanyolca/">A2 seviyesinde İspanyolca okuma metinleri</a> sayfalarına bak; dile özel ipuçları için <a href="/rehber/a2-seviyesinde-almanca-okumak/">A2 seviyesinde Almanca kitap okumak: hangi kitap, nasıl okunur?</a> ve <a href="/rehber/a2-seviyesinde-ispanyolca-okumak/">A2 seviyesinde İspanyolca kitap okumak: nereden ve nasıl başlanır?</a> rehberleri var.</p>
-<h2>Örnek: aynı cümle, üç seviye</h2>
+<h2 id="ornek-ayni-cumle-uc-seviye">Örnek: aynı cümle, üç seviye</h2>
 <p><a href="/oku/christmas-carol/">Bir Noel Şarkısı</a> (Charles Dickens) ilk bölümünden aynı balon, İngilizce seviyelerinde:</p>
 <table class="sev">
 <tr><th>İngilizce · Tam metin</th><td lang="en">A poor excuse for picking a man&#x27;s pocket every twenty-fifth of December!… Be here all the earlier next morning.</td></tr>
@@ -164,14 +185,14 @@ main>ul:not(.liste){padding-left:1.2em}
 <tr><th>Türkçe · çeviri</th><td lang="tr">Her 25 Aralık&#x27;ta cebimi soymak için zavallı bir bahane! Ertesi sabah erken gel.</td></tr>
 </table>
 <p>Bu örnekte B1 sürümü Dickens'ın cümlesini neredeyse hiç değiştirmez, çünkü cümle zaten kısadır. Asıl değişiklik A2'dedir: "picking a man's pocket" (birinin cebini soymak) deyimi "take my money" olur, "be here all the earlier" ise "come early". A2 metinleri deyimleri böyle açar; anlam kalır, kalıp sadeleşir.</p>
-<h2>Sık sorulan sorular</h2>
+<h2 id="sik-sorulan-sorular">Sık sorulan sorular</h2>
 <h3>A2 seviyesinde hangi kitaplar okunur?</h3>
 <p>Kısa ve seviyeye uyarlanmış kitaplar: sadeleştirilmiş klasikler, resimli hikâyeler ve diyalog ağırlıklı öyküler. Konusunu bildiğin bir eser seçersen bilinmeyen kelimeler hikâyeyi takip etmeni engellemez.</p>
 <h3>A2&#x27;de günde ne kadar okumalıyım?</h3>
 <p>Sayfadan çok süreye bak: günde on beş yirmi dakika ya da kısa bir bölüm yeterlidir. Önemli olan her gün okumak ve okuduğunu anlamaktır.</p>
 <h3>A2&#x27;den B1&#x27;e okuyarak geçilir mi?</h3>
 <p>Okuma tek başına yetmez ama en güçlü yardımcılardan biridir: kelime dağarcığını büyütür ve cümle yapılarını tanıdık hâle getirir. Konuşma ve yazmayla birlikte düzenli okuma, B1'e geçişi hızlandırır.</p>
-<h2>İlgili sayfalar</h2>
+<h2 id="ilgili-sayfalar">İlgili sayfalar</h2>
 <ul>
 <li><a href="/seviye/a2-ingilizce/">A2 seviyesinde İngilizce okuma metinleri</a></li>
 <li><a href="/seviye/a2-almanca/">A2 seviyesinde Almanca okuma metinleri</a></li>
@@ -184,7 +205,16 @@ main>ul:not(.liste){padding-left:1.2em}
 <p><a href="/rehber/">Tüm rehberler</a> · <a href="/seviye/">Tüm seviye sayfaları</a></p>
 <a class="cta" href="https://play.google.com/store/apps/details?id=com.livrino.app&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dorganik%26utm_content%3Drehber">Livrino&#x27;yu Google Play&#x27;den indir<small>Ücretsiz · ilk 2 bölüm her kitapta açık · Google Play</small></a>
 </main>
-<footer><div class="kap"><a href="/oku/">Kitaplar</a><a href="/yardim">Yardım</a><a href="/gizlilik">Gizlilik</a><a href="/gizlilik#silme">Verilerinin silinmesi</a><a href="/kosullar">Koşullar</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
+<footer><div class="kap"><a href="/oku/">Kitaplar</a><a href="/yardim">Yardım</a><a href="/rehber/ogretmenler-icin-livrino/">Öğretmenler</a><a href="/gizlilik">Gizlilik</a><a href="/gizlilik#silme">Verilerinin silinmesi</a><a href="/kosullar">Koşullar</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
 <script>(function(){if(!/Android/i.test(navigator.userAgent))return;document.querySelectorAll('a.cta,a.rozet').forEach(function(a){var h=a.href,i=h.indexOf('&referrer=');a.href='intent://details?id=com.livrino.app'+(i<0?'':h.slice(i))+'#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url='+encodeURIComponent(h)+';end';});})();</script>
+<script>
+(function(){var n=document.querySelector('nav.ic-yan');if(!n||!('IntersectionObserver' in window))return;
+var a=n.querySelectorAll('a[href^="#"]'),m={},g=[];
+for(var i=0;i<a.length;i++){var h=document.getElementById(decodeURIComponent(a[i].getAttribute('href').slice(1)));if(h){m[h.id]=a[i];g.push(h);}}
+if(!g.length)return;
+function s(){var c=g[0];for(var i=0;i<g.length;i++){if(g[i].getBoundingClientRect().top<window.innerHeight*0.3)c=g[i];}
+for(var j=0;j<a.length;j++)a[j].removeAttribute('aria-current');if(m[c.id])m[c.id].setAttribute('aria-current','location');}
+var o=new IntersectionObserver(s,{rootMargin:'0px 0px -70% 0px'});for(var k=0;k<g.length;k++)o.observe(g[k]);})();
+</script>
 </body>
 </html>
