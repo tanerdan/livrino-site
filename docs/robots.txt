@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /indir
 
 Sitemap: https://livrino.app/sitemap.xml
