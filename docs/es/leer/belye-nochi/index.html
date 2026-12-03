@@ -49,6 +49,24 @@ nav.dil{font:600 .9375rem/1 var(--baslik)}
 nav.dil a{color:var(--balon);opacity:.8;text-decoration:none;display:inline-block;padding:10px 7px}
 nav.dil a:hover{opacity:1;text-decoration:underline}
 nav.dil a[aria-current]{opacity:1;box-shadow:inset 0 -2px 0 var(--okra)}
+header.top{flex-wrap:wrap}.ust-sag{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:0 10px}
+a.ogr{color:var(--balon);font:700 .9375rem/1 var(--baslik);text-decoration:none;display:inline-block;padding:10px 8px;
+border:1.5px solid rgba(255,252,246,.45);border-radius:999px}
+a.ogr:hover{border-color:var(--okra);text-decoration:underline}a.ogr[aria-current]{border-color:var(--okra)}
+html{scroll-behavior:smooth}h2[id]{scroll-margin-top:16px}
+nav.ic ol{list-style:none;margin:0;padding:0}
+nav.ic a{display:block;padding:6px 0 6px 12px;border-left:2px solid var(--cizgi);color:var(--murekkep);text-decoration:none;
+font:500 .9375rem/1.35 var(--baslik)}
+nav.ic a:hover{color:var(--bordo);text-decoration:underline}
+nav.ic a[aria-current]{border-left-color:var(--bordo);color:var(--bordo);font-weight:700}
+.ic-b{font:700 .8125rem/1.3 var(--baslik);letter-spacing:.06em;text-transform:uppercase;color:var(--soluk);margin:0 0 8px}
+.ic-yan{display:none}
+nav.ic-dar details{border:1px solid var(--cizgi);border-radius:8px;background:var(--balon);padding:0 14px;margin:0 0 24px}
+nav.ic-dar summary{font:700 1rem/1.3 var(--baslik);padding:12px 30px 12px 0}
+nav.ic-dar ol{padding:0 0 12px}
+@media (min-width:1100px){.ic-dar,.ic-dar-kap{display:none}
+.ic-yan{display:block;position:absolute;top:36px;bottom:64px;left:20px;width:240px}
+.ic-yan .ic-ic{position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto;padding-right:6px}}
 footer{background:var(--bordo-koyu);color:#E6CFCB;font:400 .9375rem/1.6 var(--baslik)}
 footer .kap{max-width:1160px;margin:0 auto;padding:22px 20px 28px;display:flex;flex-wrap:wrap;gap:6px 20px}
 footer a{color:var(--balon)}footer .ph{max-width:1160px;margin:0 auto;padding:0 20px 26px}footer .ph img{display:block}
@@ -80,6 +98,7 @@ ul.liste .b span[lang]{color:var(--murekkep)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 main{max-width:800px;margin:0 auto;padding:36px 20px 64px}
+@media (min-width:1100px){main.ic-var{position:relative;max-width:1100px;padding-left:300px}}
 main p,main li{max-width:66ch}
 h1{font-size:clamp(2rem,1.4rem + 2.6vw,3rem);margin:.1em 0 .4em}
 h1 small{display:block;font:italic 400 1.25rem/1.4 var(--govde);letter-spacing:0;color:var(--soluk);margin-top:8px}
@@ -120,9 +139,11 @@ main>ul:not(.liste){padding-left:1.2em}
 </head>
 <body>
 <a class="atla" href="#icerik">Ir al contenido</a>
-<header class="top"><a class="logo" href="/es/">Livr<i>ino</i></a><nav class="dil" aria-label="Idioma"><a href="/oku/belye-nochi/" hreflang="tr" lang="tr">TR</a><a href="/en/read/belye-nochi/" hreflang="en" lang="en">EN</a><a href="/de/lesen/belye-nochi/" hreflang="de" lang="de">DE</a><a href="/es/leer/belye-nochi/" hreflang="es" lang="es" aria-current="page">ES</a></nav></header>
-<main id="icerik">
+<header class="top"><a class="logo" href="/es/">Livr<i>ino</i></a><div class="ust-sag"><a class="ogr" href="/es/guia/livrino-para-profesores/">Docentes</a><nav class="dil" aria-label="Idioma"><a href="/oku/belye-nochi/" hreflang="tr" lang="tr">TR</a><a href="/en/read/belye-nochi/" hreflang="en" lang="en">EN</a><a href="/de/lesen/belye-nochi/" hreflang="de" lang="de">DE</a><a href="/es/leer/belye-nochi/" hreflang="es" lang="es" aria-current="page">ES</a></nav></div></header>
+<main id="icerik" class="ic-var">
 <h1>Noches blancas</h1>
+<nav class="ic ic-yan" aria-label="Contenido"><div class="ic-ic"><p class="ic-b">Contenido</p><ol><li><a href="#de-que-trata">De qué trata</a></li><li><a href="#una-frase-tres-niveles">Una frase, tres niveles</a></li><li><a href="#primer-episodio-gratis-la-primera-noche">Primer episodio gratis: La primera noche</a></li><li><a href="#sobre-el-autor-fyodor-dostoyevsky">Sobre el autor: Fyodor Dostoyevsky</a></li><li><a href="#lee-este-libro-en-tu-nivel">Lee este libro en tu nivel</a></li><li><a href="#mas-libros">Más libros</a></li></ol></div></nav>
+<nav class="ic ic-dar" aria-label="Contenido"><details><summary>Contenido</summary><ol><li><a href="#de-que-trata">De qué trata</a></li><li><a href="#una-frase-tres-niveles">Una frase, tres niveles</a></li><li><a href="#primer-episodio-gratis-la-primera-noche">Primer episodio gratis: La primera noche</a></li><li><a href="#sobre-el-autor-fyodor-dostoyevsky">Sobre el autor: Fyodor Dostoyevsky</a></li><li><a href="#lee-este-libro-en-tu-nivel">Lee este libro en tu nivel</a></li><li><a href="#mas-libros">Más libros</a></li></ol></details></nav>
 <p class="by">Fyodor Dostoyevsky (1821–1881) · 1848 · 6 episodios</p>
 <div class="hero">
 <img src="/oku/img/belye-nochi/kapak.webp" width="512" height="640" alt="Noches blancas – Livrino">
@@ -131,10 +152,10 @@ main>ul:not(.liste){padding-left:1.2em}
 <p class="by">turco (Texto completo) · inglés (Texto completo, A2, B1) · español (A2, B1) · alemán (Texto completo, A2, B1)</p>
 </div>
 </div>
-<h2>De qué trata</h2>
+<h2 id="de-que-trata">De qué trata</h2>
 <p>Verano en San Petersburgo, la época de las noches blancas en que nunca oscurece. Un joven solitario que lleva años recorriendo la ciudad sin hablar con nadie ve una noche a Nástenka llorando junto a un canal y se acerca a ella. Se prometen volver a verse en el mismo lugar la noche siguiente. Durante cuatro noches se cuentan sus secretos: él, sus ensoñaciones; ella, la persona a la que espera. Uno de los relatos más breves y conmovedores de Dostoievski, sobre la soledad y la esperanza.</p>
 <a class="cta" href="https://play.google.com/store/apps/details?id=com.livrino.app&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dorganik%26utm_content%3Dkitap">Sigue leyendo en la app<small>Gratis · los 2 primeros episodios de cada libro abiertos · Google Play</small></a>
-<h2>Una frase, tres niveles</h2>
+<h2 id="una-frase-tres-niveles">Una frase, tres niveles</h2>
 <p>En Livrino cada bocadillo se lee en varios idiomas y niveles. Una frase del primer episodio:</p>
 <table class="sev">
 <tr><th>español · B1</th><td lang="es">Hacía ocho años que vivía en Petersburgo y apenas había hecho un solo conocido.</td></tr>
@@ -147,7 +168,7 @@ main>ul:not(.liste){padding-left:1.2em}
 <tr><th>alemán · B1</th><td lang="de">Ich lebte seit acht Jahren in Petersburg und hatte fast keine Bekannten.</td></tr>
 <tr><th>alemán · A2</th><td lang="de">Ich lebe seit acht Jahren in Petersburg. Ich kenne fast niemanden.</td></tr>
 </table>
-<h2>Primer episodio gratis: La primera noche</h2>
+<h2 id="primer-episodio-gratis-la-primera-noche">Primer episodio gratis: La primera noche</h2>
 <figure class="kare"><img src="/oku/img/belye-nochi/p01.webp" width="720" height="900" alt="Una noche blanca, clara y estrellada: un canal, un puente, hileras de casas y un caminante pequeño y solitario.">
 <figcaption>
 <div class="bl" lang="es"><b>ES</b>Era una noche maravillosa, querido lector, una noche como solo puede haber cuando somos jóvenes.<span class="ik" lang="en"><b>EN</b>It was a wonderful night, such a night as is only possible when we are young, dear reader.</span></div>
@@ -173,9 +194,9 @@ main>ul:not(.liste){padding-left:1.2em}
 <div class="bl" lang="es"><b>ES</b>A un lado, apoyada en la baranda del canal, había una mujer con un precioso sombrerito amarillo y una coqueta mantilla.<span class="ik" lang="en"><b>EN</b>To one side, leaning on the canal railing, stood a woman… She was wearing a charming yellow hat and a coquettish little mantilla.</span></div>
 </figcaption></figure>
 <a class="cta" href="https://play.google.com/store/apps/details?id=com.livrino.app&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dorganik%26utm_content%3Dkitap">Sigue leyendo en la app<small>Gratis · los 2 primeros episodios de cada libro abiertos · Google Play</small></a>
-<h2>Sobre el autor: Fyodor Dostoyevsky</h2>
+<h2 id="sobre-el-autor-fyodor-dostoyevsky">Sobre el autor: Fyodor Dostoyevsky</h2>
 <p>Fiódor Dostoievski (1821–1881) fue un novelista ruso, autor de Crimen y castigo y Los hermanos Karamázov, que exploró los rincones más hondos del alma.</p>
-<h2>Lee este libro en tu nivel</h2>
+<h2 id="lee-este-libro-en-tu-nivel">Lee este libro en tu nivel</h2>
 <ul>
 <li><a href="/es/nivel/a2-ingles/">Lecturas en inglés de nivel A2</a></li>
 <li><a href="/es/nivel/b1-ingles/">Lecturas en inglés de nivel B1</a></li>
@@ -184,7 +205,7 @@ main>ul:not(.liste){padding-left:1.2em}
 <li><a href="/es/guia/que-leer-en-nivel-a2/">Qué leer en nivel A2: clásicos cortos para empezar</a></li>
 <li><a href="/es/guia/aprender-idiomas-con-comics/">Aprender idiomas con cómics: por qué funciona y cómo hacerlo</a></li>
 </ul>
-<h2>Más libros</h2>
+<h2 id="mas-libros">Más libros</h2>
 <ul>
 <li><a href="/es/leer/platon-magara/">La caverna</a> – Platon</li>
 <li><a href="/es/leer/christmas-carol/">Cuento de Navidad</a> – Charles Dickens</li>
@@ -194,7 +215,16 @@ main>ul:not(.liste){padding-left:1.2em}
 <li><a href="/es/leer/jekyll-hyde/">El extraño caso del doctor Jekyll y el señor Hyde</a> – Robert Louis Stevenson</li>
 </ul>
 </main>
-<footer><div class="kap"><a href="/es/leer/">Libros</a><a href="/es/ayuda/">Ayuda</a><a href="/gizlilik">Privacidad</a><a href="/gizlilik#eliminar">Eliminar tus datos</a><a href="/kosullar">Condiciones</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
+<footer><div class="kap"><a href="/es/leer/">Libros</a><a href="/es/ayuda/">Ayuda</a><a href="/es/guia/livrino-para-profesores/">Docentes</a><a href="/gizlilik">Privacidad</a><a href="/gizlilik#eliminar">Eliminar tus datos</a><a href="/kosullar">Condiciones</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
 <script>(function(){if(!/Android/i.test(navigator.userAgent))return;document.querySelectorAll('a.cta,a.rozet').forEach(function(a){var h=a.href,i=h.indexOf('&referrer=');a.href='intent://details?id=com.livrino.app'+(i<0?'':h.slice(i))+'#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url='+encodeURIComponent(h)+';end';});})();</script>
+<script>
+(function(){var n=document.querySelector('nav.ic-yan');if(!n||!('IntersectionObserver' in window))return;
+var a=n.querySelectorAll('a[href^="#"]'),m={},g=[];
+for(var i=0;i<a.length;i++){var h=document.getElementById(decodeURIComponent(a[i].getAttribute('href').slice(1)));if(h){m[h.id]=a[i];g.push(h);}}
+if(!g.length)return;
+function s(){var c=g[0];for(var i=0;i<g.length;i++){if(g[i].getBoundingClientRect().top<window.innerHeight*0.3)c=g[i];}
+for(var j=0;j<a.length;j++)a[j].removeAttribute('aria-current');if(m[c.id])m[c.id].setAttribute('aria-current','location');}
+var o=new IntersectionObserver(s,{rootMargin:'0px 0px -70% 0px'});for(var k=0;k<g.length;k++)o.observe(g[k]);})();
+</script>
 </body>
 </html>
