@@ -51,6 +51,24 @@ nav.dil{font:600 .9375rem/1 var(--baslik)}
 nav.dil a{color:var(--balon);opacity:.8;text-decoration:none;display:inline-block;padding:10px 7px}
 nav.dil a:hover{opacity:1;text-decoration:underline}
 nav.dil a[aria-current]{opacity:1;box-shadow:inset 0 -2px 0 var(--okra)}
+header.top{flex-wrap:wrap}.ust-sag{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:0 10px}
+a.ogr{color:var(--balon);font:700 .9375rem/1 var(--baslik);text-decoration:none;display:inline-block;padding:10px 8px;
+border:1.5px solid rgba(255,252,246,.45);border-radius:999px}
+a.ogr:hover{border-color:var(--okra);text-decoration:underline}a.ogr[aria-current]{border-color:var(--okra)}
+html{scroll-behavior:smooth}h2[id]{scroll-margin-top:16px}
+nav.ic ol{list-style:none;margin:0;padding:0}
+nav.ic a{display:block;padding:6px 0 6px 12px;border-left:2px solid var(--cizgi);color:var(--murekkep);text-decoration:none;
+font:500 .9375rem/1.35 var(--baslik)}
+nav.ic a:hover{color:var(--bordo);text-decoration:underline}
+nav.ic a[aria-current]{border-left-color:var(--bordo);color:var(--bordo);font-weight:700}
+.ic-b{font:700 .8125rem/1.3 var(--baslik);letter-spacing:.06em;text-transform:uppercase;color:var(--soluk);margin:0 0 8px}
+.ic-yan{display:none}
+nav.ic-dar details{border:1px solid var(--cizgi);border-radius:8px;background:var(--balon);padding:0 14px;margin:0 0 24px}
+nav.ic-dar summary{font:700 1rem/1.3 var(--baslik);padding:12px 30px 12px 0}
+nav.ic-dar ol{padding:0 0 12px}
+@media (min-width:1100px){.ic-dar,.ic-dar-kap{display:none}
+.ic-yan{display:block;position:absolute;top:36px;bottom:64px;left:20px;width:240px}
+.ic-yan .ic-ic{position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto;padding-right:6px}}
 footer{background:var(--bordo-koyu);color:#E6CFCB;font:400 .9375rem/1.6 var(--baslik)}
 footer .kap{max-width:1160px;margin:0 auto;padding:22px 20px 28px;display:flex;flex-wrap:wrap;gap:6px 20px}
 footer a{color:var(--balon)}footer .ph{max-width:1160px;margin:0 auto;padding:0 20px 26px}footer .ph img{display:block}
@@ -82,6 +100,7 @@ ul.liste .b span[lang]{color:var(--murekkep)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 main{max-width:800px;margin:0 auto;padding:36px 20px 64px}
+@media (min-width:1100px){main.ic-var{position:relative;max-width:1100px;padding-left:300px}}
 main p,main li{max-width:66ch}
 h1{font-size:clamp(2rem,1.4rem + 2.6vw,3rem);margin:.1em 0 .4em}
 h1 small{display:block;font:italic 400 1.25rem/1.4 var(--govde);letter-spacing:0;color:var(--soluk);margin-top:8px}
@@ -122,14 +141,16 @@ main>ul:not(.liste){padding-left:1.2em}
 </head>
 <body>
 <a class="atla" href="#icerik">Zum Inhalt</a>
-<header class="top"><a class="logo" href="/de/">Livr<i>ino</i></a><nav class="dil" aria-label="Sprache"><a href="/rehber/klasiklerle-ingilizce-ogrenmek/" hreflang="tr" lang="tr">TR</a><a href="/en/guide/learn-english-with-classic-novels/" hreflang="en" lang="en">EN</a><a href="/de/ratgeber/englisch-lernen-mit-klassikern/" hreflang="de" lang="de" aria-current="page">DE</a><a href="/es/guia/aprender-ingles-con-clasicos/" hreflang="es" lang="es">ES</a></nav></header>
-<main id="icerik">
+<header class="top"><a class="logo" href="/de/">Livr<i>ino</i></a><div class="ust-sag"><a class="ogr" href="/de/ratgeber/livrino-fuer-lehrkraefte/">Lehrkräfte</a><nav class="dil" aria-label="Sprache"><a href="/rehber/klasiklerle-ingilizce-ogrenmek/" hreflang="tr" lang="tr">TR</a><a href="/en/guide/learn-english-with-classic-novels/" hreflang="en" lang="en">EN</a><a href="/de/ratgeber/englisch-lernen-mit-klassikern/" hreflang="de" lang="de" aria-current="page">DE</a><a href="/es/guia/aprender-ingles-con-clasicos/" hreflang="es" lang="es">ES</a></nav></div></header>
+<main id="icerik" class="ic-var">
 <h1>Englisch lernen mit Klassikern: Mit welchem Buch und welchem Niveau anfangen?</h1>
+<nav class="ic ic-yan" aria-label="Inhalt"><div class="ic-ic"><p class="ic-b">Inhalt</p><ol><li><a href="#warum-klassiker">Warum Klassiker?</a></li><li><a href="#schritt-fuer-schritt-klassiker-auf-englisch-lesen">Schritt für Schritt: Klassiker auf Englisch lesen</a></li><li><a href="#mit-welchem-buch-anfangen">Mit welchem Buch anfangen?</a></li><li><a href="#mit-dem-deutschen-vergleichen-aber-nicht-in-jeder-zeile">Mit dem Deutschen vergleichen, aber nicht in jeder Zeile</a></li><li><a href="#wie-schnell-komme-ich-voran">Wie schnell komme ich voran?</a></li><li><a href="#beispiel-ein-satz-drei-niveaus">Beispiel: ein Satz, drei Niveaus</a></li><li><a href="#haeufige-fragen">Häufige Fragen</a></li><li><a href="#weiterlesen">Weiterlesen</a></li></ol></div></nav>
+<nav class="ic ic-dar" aria-label="Inhalt"><details><summary>Inhalt</summary><ol><li><a href="#warum-klassiker">Warum Klassiker?</a></li><li><a href="#schritt-fuer-schritt-klassiker-auf-englisch-lesen">Schritt für Schritt: Klassiker auf Englisch lesen</a></li><li><a href="#mit-welchem-buch-anfangen">Mit welchem Buch anfangen?</a></li><li><a href="#mit-dem-deutschen-vergleichen-aber-nicht-in-jeder-zeile">Mit dem Deutschen vergleichen, aber nicht in jeder Zeile</a></li><li><a href="#wie-schnell-komme-ich-voran">Wie schnell komme ich voran?</a></li><li><a href="#beispiel-ein-satz-drei-niveaus">Beispiel: ein Satz, drei Niveaus</a></li><li><a href="#haeufige-fragen">Häufige Fragen</a></li><li><a href="#weiterlesen">Weiterlesen</a></li></ol></details></nav>
 <p class="ust">Kurz gesagt</p>
 <p>Um mit Klassikern Englisch zu lernen, beginnst du mit einem kurzen Klassiker, liest ihn auf deinem Niveau (für die meisten A2 oder B1) und hörst dabei das Audio. Nach jedem beendeten Buch gehst du eine Stufe höher und kommst so mit der Zeit beim Volltext an, also bei den Sätzen des Autors. Für den Anfang eignen sich kurze, dialogreiche Bücher wie Oscar Wildes Das Gespenst von Canterville.</p>
-<h2>Warum Klassiker?</h2>
+<h2 id="warum-klassiker">Warum Klassiker?</h2>
 <p>Englische Klassiker bieten Lernenden zweierlei: eine gut gebaute Geschichte und die Grundstrukturen des Englischen, die seit Jahrhunderten in Gebrauch sind. Sherlock Holmes, Scrooge oder Jekyll und Hyde kennen die meisten irgendwoher, und wer die Handlung grob kennt, kann beim Lesen in der Fremdsprache Lücken viel leichter füllen. Die Schwierigkeit: Das Englisch des 19. Jahrhunderts hat längere Sätze und Wörter, die heute kaum noch jemand benutzt. Deshalb lohnt es sich, einen Klassiker in einer Fassung auf deinem Niveau zu beginnen statt im Original.</p>
-<h2>Schritt für Schritt: Klassiker auf Englisch lesen</h2>
+<h2 id="schritt-fuer-schritt-klassiker-auf-englisch-lesen">Schritt für Schritt: Klassiker auf Englisch lesen</h2>
 <ol class="adim">
 <li><b>Wähle ein kurzes Buch.</b> Das erste Buch sollte so kurz sein, dass du es schaffst. Ein beendetes kurzes Buch motiviert mehr als ein langer Roman, den du abbrichst.</li>
 <li><b>Bestimme dein Niveau.</b> A2 nutzt kurze Sätze und Alltagswörter, B1 bringt mehr Details. Wenn du unsicher bist, lies <a href="/de/ratgeber/sprachniveau-a2-b1/">Was bedeuten A2 und B1? Sprachniveau finden und mit dem richtigen Buch anfangen</a>.</li>
@@ -137,7 +158,7 @@ main>ul:not(.liste){padding-left:1.2em}
 <li><b>Erschließ unbekannte Wörter zuerst aus dem Zusammenhang.</b> Notiere ein Wort nur, wenn du es nicht erraten kannst und es immer wieder vorkommt.</li>
 <li><b>Geh nach jedem Buch eine Stufe höher.</b> Lies eine Szene aus demselben Buch auf B1 oder im Volltext und sieh den Unterschied selbst.</li>
 </ol>
-<h2>Mit welchem Buch anfangen?</h2>
+<h2 id="mit-welchem-buch-anfangen">Mit welchem Buch anfangen?</h2>
 <ul>
 <li><a href="/de/lesen/canterville-ghost/">Das Gespenst von Canterville</a> (Oscar Wilde): kurz, witzig, viele Dialoge; der leichteste Einstieg.</li>
 <li><a href="/de/lesen/christmas-carol/">Eine Weihnachtsgeschichte</a> (Charles Dickens): leicht zu verfolgen, weil du die Geschichte wahrscheinlich schon kennst.</li>
@@ -145,11 +166,11 @@ main>ul:not(.liste){padding-left:1.2em}
 <li><a href="/de/lesen/hound-of-the-baskervilles/">Der Hund der Baskervilles</a> (Arthur Conan Doyle): der berühmteste Fall von Sherlock Holmes; mit neun Folgen ein gutes Ziel nach dem ersten Buch.</li>
 </ul>
 <p>Diese vier Bücher wurden auf Englisch geschrieben, ihr Volltext sind also die Worte der Autoren. Auch übersetzte Klassiker wie <a href="/de/lesen/belye-nochi/">Weiße Nächte</a> kannst du auf Englisch lesen; dort ist der Volltext eine englische Übersetzung. Bei <a href="/de/lesen/die-verwandlung/">Die Verwandlung</a> hast du einen besonderen Vorteil: Du kannst Kafkas deutsches Original direkt neben die englische Fassung legen.</p>
-<h2>Mit dem Deutschen vergleichen, aber nicht in jeder Zeile</h2>
+<h2 id="mit-dem-deutschen-vergleichen-aber-nicht-in-jeder-zeile">Mit dem Deutschen vergleichen, aber nicht in jeder Zeile</h2>
 <p>Bei einem Satz, an dem du hängst, hilft ein Blick auf die Übersetzung; bei jedem Satz verhindert er, dass du auf Englisch denkst. Schau zuerst auf Bild und Zusammenhang, rate und vergleiche nur bei Bedarf. Viele Wörter sind nahe Verwandte (house, hand, water), aber Vorsicht bei falschen Freunden: „become“ heißt werden, nicht bekommen, und „eventually“ heißt schließlich, nicht eventuell.</p>
-<h2>Wie schnell komme ich voran?</h2>
+<h2 id="wie-schnell-komme-ich-voran">Wie schnell komme ich voran?</h2>
 <p>Eine feste Zeit zu versprechen, wäre unseriös; jeder lernt in seinem Tempo. Die Wirkung regelmäßigen Lesens zeigt sich aber schnell: Du triffst immer wieder dieselben Wörter und merkst nach ein paar Folgen, dass du sie nicht mehr nachschlagen musst. Fünf Tage pro Woche, eine Folge am Tag, ist ein guter Anfangsrhythmus.</p>
-<h2>Beispiel: ein Satz, drei Niveaus</h2>
+<h2 id="beispiel-ein-satz-drei-niveaus">Beispiel: ein Satz, drei Niveaus</h2>
 <p>Dieselbe Sprechblase aus der ersten Folge von <a href="/de/lesen/canterville-ghost/">Das Gespenst von Canterville</a> (Oscar Wilde), auf jedem Niveau (Englisch):</p>
 <table class="sev">
 <tr><th>Englisch · Volltext</th><td lang="en">Lord Canterville himself… had felt it his duty to mention the fact to Mr. Otis when they came to discuss terms.</td></tr>
@@ -158,14 +179,14 @@ main>ul:not(.liste){padding-left:1.2em}
 <tr><th>Deutsch · Übersetzung</th><td lang="de">Lord Canterville selbst … hatte es für seine Pflicht gehalten, Mr. Otis davon zu erzählen, als sie über die Bedingungen sprachen.</td></tr>
 </table>
 <p>Wildes Original klingt förmlich: „had felt it his duty to mention the fact“, „came to discuss terms“. Die B1-Fassung behält die Pflicht („his duty“), sagt aber schlicht „tell“ und „discussed the sale“. Die A2-Fassung erklärt, wer Lord Canterville ist („who was selling the house“), und ersetzt die Pflicht durch das alltägliche „felt he had to“.</p>
-<h2>Häufige Fragen</h2>
+<h2 id="haeufige-fragen">Häufige Fragen</h2>
 <h3>Welcher Klassiker eignet sich am besten zum Englischlernen?</h3>
 <p>Für das erste Buch etwas Kurzes mit vielen Dialogen: Das Gespenst von Canterville ist ein guter Start. Danach bekannte Geschichten wie Eine Weihnachtsgeschichte oder Dr. Jekyll und Mr. Hyde, später längere Bücher wie Der Hund der Baskervilles.</p>
 <h3>Sollte ich Klassiker im Original lesen?</h3>
 <p>Ab B2 ja. Auf A2 oder B1 ist das Original meist anstrengend; wer mit einer angepassten Fassung beginnt und Lieblingsszenen später im Volltext liest, kommt weiter.</p>
 <h3>Verderben vereinfachte Klassiker die Geschichte?</h3>
 <p>Eine gute Bearbeitung bewahrt Handlung und Figuren; anders sind Satzlänge und Wortwahl. Um den Stil des Autors ganz zu erleben, nimmst du dir als nächsten Schritt den Volltext vor.</p>
-<h2>Weiterlesen</h2>
+<h2 id="weiterlesen">Weiterlesen</h2>
 <ul>
 <li><a href="/de/niveau/a2-englisch/">Englisch lesen auf Niveau A2</a></li>
 <li><a href="/de/niveau/b1-englisch/">Englisch lesen auf Niveau B1</a></li>
@@ -178,7 +199,16 @@ main>ul:not(.liste){padding-left:1.2em}
 <p><a href="/de/ratgeber/">Alle Ratgeber</a> · <a href="/de/niveau/">Alle Niveau-Seiten</a></p>
 <a class="cta" href="https://play.google.com/store/apps/details?id=com.livrino.app&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dorganik%26utm_content%3Drehber">Livrino bei Google Play laden<small>Gratis · die ersten 2 Folgen jedes Buches offen · Google Play</small></a>
 </main>
-<footer><div class="kap"><a href="/de/lesen/">Bücher</a><a href="/de/hilfe/">Hilfe</a><a href="/gizlilik">Datenschutz</a><a href="/gizlilik#loeschen">Daten löschen lassen</a><a href="/kosullar">Bedingungen</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
+<footer><div class="kap"><a href="/de/lesen/">Bücher</a><a href="/de/hilfe/">Hilfe</a><a href="/de/ratgeber/livrino-fuer-lehrkraefte/">Lehrkräfte</a><a href="/gizlilik">Datenschutz</a><a href="/gizlilik#loeschen">Daten löschen lassen</a><a href="/kosullar">Bedingungen</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
 <script>(function(){if(!/Android/i.test(navigator.userAgent))return;document.querySelectorAll('a.cta,a.rozet').forEach(function(a){var h=a.href,i=h.indexOf('&referrer=');a.href='intent://details?id=com.livrino.app'+(i<0?'':h.slice(i))+'#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url='+encodeURIComponent(h)+';end';});})();</script>
+<script>
+(function(){var n=document.querySelector('nav.ic-yan');if(!n||!('IntersectionObserver' in window))return;
+var a=n.querySelectorAll('a[href^="#"]'),m={},g=[];
+for(var i=0;i<a.length;i++){var h=document.getElementById(decodeURIComponent(a[i].getAttribute('href').slice(1)));if(h){m[h.id]=a[i];g.push(h);}}
+if(!g.length)return;
+function s(){var c=g[0];for(var i=0;i<g.length;i++){if(g[i].getBoundingClientRect().top<window.innerHeight*0.3)c=g[i];}
+for(var j=0;j<a.length;j++)a[j].removeAttribute('aria-current');if(m[c.id])m[c.id].setAttribute('aria-current','location');}
+var o=new IntersectionObserver(s,{rootMargin:'0px 0px -70% 0px'});for(var k=0;k<g.length;k++)o.observe(g[k]);})();
+</script>
 </body>
 </html>
