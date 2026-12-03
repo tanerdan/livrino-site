@@ -50,6 +50,24 @@ nav.dil{font:600 .9375rem/1 var(--baslik)}
 nav.dil a{color:var(--balon);opacity:.8;text-decoration:none;display:inline-block;padding:10px 7px}
 nav.dil a:hover{opacity:1;text-decoration:underline}
 nav.dil a[aria-current]{opacity:1;box-shadow:inset 0 -2px 0 var(--okra)}
+header.top{flex-wrap:wrap}.ust-sag{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:0 10px}
+a.ogr{color:var(--balon);font:700 .9375rem/1 var(--baslik);text-decoration:none;display:inline-block;padding:10px 8px;
+border:1.5px solid rgba(255,252,246,.45);border-radius:999px}
+a.ogr:hover{border-color:var(--okra);text-decoration:underline}a.ogr[aria-current]{border-color:var(--okra)}
+html{scroll-behavior:smooth}h2[id]{scroll-margin-top:16px}
+nav.ic ol{list-style:none;margin:0;padding:0}
+nav.ic a{display:block;padding:6px 0 6px 12px;border-left:2px solid var(--cizgi);color:var(--murekkep);text-decoration:none;
+font:500 .9375rem/1.35 var(--baslik)}
+nav.ic a:hover{color:var(--bordo);text-decoration:underline}
+nav.ic a[aria-current]{border-left-color:var(--bordo);color:var(--bordo);font-weight:700}
+.ic-b{font:700 .8125rem/1.3 var(--baslik);letter-spacing:.06em;text-transform:uppercase;color:var(--soluk);margin:0 0 8px}
+.ic-yan{display:none}
+nav.ic-dar details{border:1px solid var(--cizgi);border-radius:8px;background:var(--balon);padding:0 14px;margin:0 0 24px}
+nav.ic-dar summary{font:700 1rem/1.3 var(--baslik);padding:12px 30px 12px 0}
+nav.ic-dar ol{padding:0 0 12px}
+@media (min-width:1100px){.ic-dar,.ic-dar-kap{display:none}
+.ic-yan{display:block;position:absolute;top:36px;bottom:64px;left:20px;width:240px}
+.ic-yan .ic-ic{position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto;padding-right:6px}}
 footer{background:var(--bordo-koyu);color:#E6CFCB;font:400 .9375rem/1.6 var(--baslik)}
 footer .kap{max-width:1160px;margin:0 auto;padding:22px 20px 28px;display:flex;flex-wrap:wrap;gap:6px 20px}
 footer a{color:var(--balon)}footer .ph{max-width:1160px;margin:0 auto;padding:0 20px 26px}footer .ph img{display:block}
@@ -81,6 +99,7 @@ ul.liste .b span[lang]{color:var(--murekkep)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 main{max-width:800px;margin:0 auto;padding:36px 20px 64px}
+@media (min-width:1100px){main.ic-var{position:relative;max-width:1100px;padding-left:300px}}
 main p,main li{max-width:66ch}
 h1{font-size:clamp(2rem,1.4rem + 2.6vw,3rem);margin:.1em 0 .4em}
 h1 small{display:block;font:italic 400 1.25rem/1.4 var(--govde);letter-spacing:0;color:var(--soluk);margin-top:8px}
@@ -121,34 +140,36 @@ main>ul:not(.liste){padding-left:1.2em}
 </head>
 <body>
 <a class="atla" href="#icerik">İçeriğe geç</a>
-<header class="top"><a class="logo" href="/">Livr<i>ino</i></a><nav class="dil" aria-label="Dil"><a href="/rehber/ogretmenler-icin-livrino/" hreflang="tr" lang="tr" aria-current="page">TR</a><a href="/en/guide/livrino-for-teachers/" hreflang="en" lang="en">EN</a><a href="/de/ratgeber/livrino-fuer-lehrkraefte/" hreflang="de" lang="de">DE</a><a href="/es/guia/livrino-para-profesores/" hreflang="es" lang="es">ES</a></nav></header>
-<main id="icerik">
+<header class="top"><a class="logo" href="/">Livr<i>ino</i></a><div class="ust-sag"><a class="ogr" href="/rehber/ogretmenler-icin-livrino/" aria-current="page">Öğretmenler</a><nav class="dil" aria-label="Dil"><a href="/rehber/ogretmenler-icin-livrino/" hreflang="tr" lang="tr" aria-current="page">TR</a><a href="/en/guide/livrino-for-teachers/" hreflang="en" lang="en">EN</a><a href="/de/ratgeber/livrino-fuer-lehrkraefte/" hreflang="de" lang="de">DE</a><a href="/es/guia/livrino-para-profesores/" hreflang="es" lang="es">ES</a></nav></div></header>
+<main id="icerik" class="ic-var">
 <h1>Öğretmenler için Livrino: sınıfta çizgi romanla okuma</h1>
+<nav class="ic ic-yan" aria-label="İçindekiler"><div class="ic-ic"><p class="ic-b">İçindekiler</p><ol><li><a href="#neden-sinifta-ise-yarar">Neden sınıfta işe yarar?</a></li><li><a href="#seviye-nasil-secilir">Seviye nasıl seçilir?</a></li><li><a href="#10-dakikalik-ders-rutini">10 dakikalık ders rutini</a></li><li><a href="#etkinlik-fikirleri">Etkinlik fikirleri</a></li><li><a href="#hangi-kitaplarla-baslanir">Hangi kitaplarla başlanır?</a></li><li><a href="#kayit">Ücretsiz öğretmen kodu ve ders malzemeleri</a></li></ol></div></nav>
+<nav class="ic ic-dar" aria-label="İçindekiler"><details><summary>İçindekiler</summary><ol><li><a href="#neden-sinifta-ise-yarar">Neden sınıfta işe yarar?</a></li><li><a href="#seviye-nasil-secilir">Seviye nasıl seçilir?</a></li><li><a href="#10-dakikalik-ders-rutini">10 dakikalık ders rutini</a></li><li><a href="#etkinlik-fikirleri">Etkinlik fikirleri</a></li><li><a href="#hangi-kitaplarla-baslanir">Hangi kitaplarla başlanır?</a></li><li><a href="#kayit">Ücretsiz öğretmen kodu ve ders malzemeleri</a></li></ol></details></nav>
 <p>Livrino, dünya klasiklerini dikey çizgi roman olarak İngilizce, Almanca, İspanyolca ve Türkçe sunar. Her balon tam metin, B1 ve A2 seviyesinde okunabilir, sesli dinlenebilir ve zor kelimeler sözlükte açıklanır. Bu sayfa, Livrino'yu derste ya da ödevde kullanmak isteyen öğretmenler içindir.</p>
-<h2>Neden sınıfta işe yarar?</h2>
+<h2 id="neden-sinifta-ise-yarar">Neden sınıfta işe yarar?</h2>
 <ul>
 <li><b>Görsel bağlam:</b> kareler, öğrencinin bilmediği kelimeyi tahmin etmesine yardım eder; anlam sözlükten önce resimden gelir.</li>
 <li><b>Kısa parçalar:</b> bir bölüm 20–30 karedir; bir ders saatinin küçük bir kısmına sığar.</li>
 <li><b>Aynı hikâye, farklı seviyeler:</b> karma sınıfta her öğrenci aynı sahneyi kendi seviyesinde okur, sonra birlikte konuşursunuz.</li>
 <li><b>Ses:</b> her balon dinlenebilir; telaffuz ve vurgu için model olur.</li>
 </ul>
-<h2>Seviye nasıl seçilir?</h2>
+<h2 id="seviye-nasil-secilir">Seviye nasıl seçilir?</h2>
 <p>A2, temel düzeyi bitirmiş öğrenciler içindir: kısa cümleler, gündelik kelimeler. B1 ayrıntıyı korur, cümleleri bağlaçlarla uzatır. Tam metin, yazarın kendi cümleleridir. Kararsızsanız sınıfın ilk bölümü A2'de okumasını, sonra iyi okuyanların B1'e geçmesini öneririz. Seviyeler hakkında: <a href="/rehber/a2-b1-seviyeleri/">A2, B1 ne demek?</a></p>
-<h2>10 dakikalık ders rutini</h2>
+<h2 id="10-dakikalik-ders-rutini">10 dakikalık ders rutini</h2>
 <ul>
 <li><b>1. Tahmin (2 dk):</b> ilk kareyi tahtaya yansıtın; "Burada ne oluyor?" diye sorun.</li>
 <li><b>2. Dinle ve oku (4 dk):</b> balonları sesli dinletin; öğrenciler metni takip etsin.</li>
 <li><b>3. Kelime avı (2 dk):</b> her öğrenci bölümden üç yeni kelime seçsin, sözlük açıklamasıyla yazsın.</li>
 <li><b>4. Konuş (2 dk):</b> "Sence karakter şimdi ne yapacak?" sorusuyla bir sonraki bölümü merak ettirin.</li>
 </ul>
-<h2>Etkinlik fikirleri</h2>
+<h2 id="etkinlik-fikirleri">Etkinlik fikirleri</h2>
 <ul>
 <li><b>Rol okuma:</b> her öğrenci bir karakterin balonlarını okur; önce sesi dinler, sonra kendisi okur.</li>
 <li><b>Seviye karşılaştırma:</b> aynı balonu A2 ve tam metinde yan yana okuyun; hangi kelimeler ve yapılar değişmiş?</li>
 <li><b>Balonu doldur:</b> bir karenin balonunu gizleyin; öğrenciler kendi cümlelerini yazsın, sonra asıl metinle karşılaştırsın.</li>
 <li><b>Özet:</b> bölüm sonunda üç cümlelik özet; A2 öğrencileri için kare sırasına bakarak.</li>
 </ul>
-<h2>Hangi kitaplarla başlanır?</h2>
+<h2 id="hangi-kitaplarla-baslanir">Hangi kitaplarla başlanır?</h2>
 <p>Kısa ve tanıdık hikâyeler iyi bir başlangıçtır: <a href="/oku/canterville-ghost/">Canterville Hayaleti</a>, <a href="/oku/jekyll-hyde/">Dr. Jekyll ile Bay Hyde</a>, <a href="/oku/christmas-carol/">Bir Noel Şarkısı</a>, <a href="/oku/hound-of-the-baskervilles/">Baskerville'lerin Köpeği</a>. Her kitabın ilk iki bölümü ücretsizdir; uygulama hesap açmadan çalışır.</p>
 <h2 id="kayit">Ücretsiz öğretmen kodu ve ders malzemeleri</h2>
 <p>Kayıt olan öğretmenlere 30 günlük ücretsiz <b>Livrino Plus</b> kodu gönderiyoruz. Ayrıca her kitap için yazdırılabilir çalışma kâğıtları ve ders planları hazırlıyoruz; malzemeler hazır oldukça kayıtlı öğretmenlere iletilecek. Görüş ve önerileriniz uygulamanın gelişmesine doğrudan yön veriyor.</p>
@@ -192,7 +213,16 @@ else m(o.s===429?"cok":o.j.kod==="riza"?"riza":o.s===400?"gecersiz":"hata","hata
 <p><a href="/rehber/">Tüm rehberler</a> · <a href="/seviye/">Tüm seviye sayfaları</a></p>
 <a class="cta" href="https://play.google.com/store/apps/details?id=com.livrino.app&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dorganik%26utm_content%3Drehber">Livrino&#x27;yu Google Play&#x27;den indir<small>Ücretsiz · ilk 2 bölüm her kitapta açık · Google Play</small></a>
 </main>
-<footer><div class="kap"><a href="/oku/">Kitaplar</a><a href="/yardim">Yardım</a><a href="/gizlilik">Gizlilik</a><a href="/gizlilik#silme">Verilerinin silinmesi</a><a href="/kosullar">Koşullar</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
+<footer><div class="kap"><a href="/oku/">Kitaplar</a><a href="/yardim">Yardım</a><a href="/rehber/ogretmenler-icin-livrino/">Öğretmenler</a><a href="/gizlilik">Gizlilik</a><a href="/gizlilik#silme">Verilerinin silinmesi</a><a href="/kosullar">Koşullar</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
 <script>(function(){if(!/Android/i.test(navigator.userAgent))return;document.querySelectorAll('a.cta,a.rozet').forEach(function(a){var h=a.href,i=h.indexOf('&referrer=');a.href='intent://details?id=com.livrino.app'+(i<0?'':h.slice(i))+'#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url='+encodeURIComponent(h)+';end';});})();</script>
+<script>
+(function(){var n=document.querySelector('nav.ic-yan');if(!n||!('IntersectionObserver' in window))return;
+var a=n.querySelectorAll('a[href^="#"]'),m={},g=[];
+for(var i=0;i<a.length;i++){var h=document.getElementById(decodeURIComponent(a[i].getAttribute('href').slice(1)));if(h){m[h.id]=a[i];g.push(h);}}
+if(!g.length)return;
+function s(){var c=g[0];for(var i=0;i<g.length;i++){if(g[i].getBoundingClientRect().top<window.innerHeight*0.3)c=g[i];}
+for(var j=0;j<a.length;j++)a[j].removeAttribute('aria-current');if(m[c.id])m[c.id].setAttribute('aria-current','location');}
+var o=new IntersectionObserver(s,{rootMargin:'0px 0px -70% 0px'});for(var k=0;k<g.length;k++)o.observe(g[k]);})();
+</script>
 </body>
 </html>
