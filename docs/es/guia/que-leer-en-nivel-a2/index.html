@@ -51,6 +51,24 @@ nav.dil{font:600 .9375rem/1 var(--baslik)}
 nav.dil a{color:var(--balon);opacity:.8;text-decoration:none;display:inline-block;padding:10px 7px}
 nav.dil a:hover{opacity:1;text-decoration:underline}
 nav.dil a[aria-current]{opacity:1;box-shadow:inset 0 -2px 0 var(--okra)}
+header.top{flex-wrap:wrap}.ust-sag{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:0 10px}
+a.ogr{color:var(--balon);font:700 .9375rem/1 var(--baslik);text-decoration:none;display:inline-block;padding:10px 8px;
+border:1.5px solid rgba(255,252,246,.45);border-radius:999px}
+a.ogr:hover{border-color:var(--okra);text-decoration:underline}a.ogr[aria-current]{border-color:var(--okra)}
+html{scroll-behavior:smooth}h2[id]{scroll-margin-top:16px}
+nav.ic ol{list-style:none;margin:0;padding:0}
+nav.ic a{display:block;padding:6px 0 6px 12px;border-left:2px solid var(--cizgi);color:var(--murekkep);text-decoration:none;
+font:500 .9375rem/1.35 var(--baslik)}
+nav.ic a:hover{color:var(--bordo);text-decoration:underline}
+nav.ic a[aria-current]{border-left-color:var(--bordo);color:var(--bordo);font-weight:700}
+.ic-b{font:700 .8125rem/1.3 var(--baslik);letter-spacing:.06em;text-transform:uppercase;color:var(--soluk);margin:0 0 8px}
+.ic-yan{display:none}
+nav.ic-dar details{border:1px solid var(--cizgi);border-radius:8px;background:var(--balon);padding:0 14px;margin:0 0 24px}
+nav.ic-dar summary{font:700 1rem/1.3 var(--baslik);padding:12px 30px 12px 0}
+nav.ic-dar ol{padding:0 0 12px}
+@media (min-width:1100px){.ic-dar,.ic-dar-kap{display:none}
+.ic-yan{display:block;position:absolute;top:36px;bottom:64px;left:20px;width:240px}
+.ic-yan .ic-ic{position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto;padding-right:6px}}
 footer{background:var(--bordo-koyu);color:#E6CFCB;font:400 .9375rem/1.6 var(--baslik)}
 footer .kap{max-width:1160px;margin:0 auto;padding:22px 20px 28px;display:flex;flex-wrap:wrap;gap:6px 20px}
 footer a{color:var(--balon)}footer .ph{max-width:1160px;margin:0 auto;padding:0 20px 26px}footer .ph img{display:block}
@@ -82,6 +100,7 @@ ul.liste .b span[lang]{color:var(--murekkep)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 main{max-width:800px;margin:0 auto;padding:36px 20px 64px}
+@media (min-width:1100px){main.ic-var{position:relative;max-width:1100px;padding-left:300px}}
 main p,main li{max-width:66ch}
 h1{font-size:clamp(2rem,1.4rem + 2.6vw,3rem);margin:.1em 0 .4em}
 h1 small{display:block;font:italic 400 1.25rem/1.4 var(--govde);letter-spacing:0;color:var(--soluk);margin-top:8px}
@@ -122,21 +141,23 @@ main>ul:not(.liste){padding-left:1.2em}
 </head>
 <body>
 <a class="atla" href="#icerik">Ir al contenido</a>
-<header class="top"><a class="logo" href="/es/">Livr<i>ino</i></a><nav class="dil" aria-label="Idioma"><a href="/rehber/a2-seviyesinde-ne-okunur/" hreflang="tr" lang="tr">TR</a><a href="/en/guide/what-to-read-at-a2/" hreflang="en" lang="en">EN</a><a href="/de/ratgeber/was-lesen-auf-a2/" hreflang="de" lang="de">DE</a><a href="/es/guia/que-leer-en-nivel-a2/" hreflang="es" lang="es" aria-current="page">ES</a></nav></header>
-<main id="icerik">
+<header class="top"><a class="logo" href="/es/">Livr<i>ino</i></a><div class="ust-sag"><a class="ogr" href="/es/guia/livrino-para-profesores/">Docentes</a><nav class="dil" aria-label="Idioma"><a href="/rehber/a2-seviyesinde-ne-okunur/" hreflang="tr" lang="tr">TR</a><a href="/en/guide/what-to-read-at-a2/" hreflang="en" lang="en">EN</a><a href="/de/ratgeber/was-lesen-auf-a2/" hreflang="de" lang="de">DE</a><a href="/es/guia/que-leer-en-nivel-a2/" hreflang="es" lang="es" aria-current="page">ES</a></nav></div></header>
+<main id="icerik" class="ic-var">
 <h1>Qué leer en nivel A2: clásicos cortos para empezar</h1>
+<nav class="ic ic-yan" aria-label="Contenido"><div class="ic-ic"><p class="ic-b">Contenido</p><ol><li><a href="#cuatro-rasgos-de-un-buen-texto-para-a2">Cuatro rasgos de un buen texto para A2</a></li><li><a href="#que-dejar-para-mas-adelante">Qué dejar para más adelante</a></li><li><a href="#paso-a-paso-terminar-un-libro-en-a2">Paso a paso: terminar un libro en A2</a></li><li><a href="#libros-para-leer-en-a2">Libros para leer en A2</a></li><li><a href="#ejemplo-una-frase-tres-niveles">Ejemplo: una frase, tres niveles</a></li><li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li><li><a href="#paginas-relacionadas">Páginas relacionadas</a></li></ol></div></nav>
+<nav class="ic ic-dar" aria-label="Contenido"><details><summary>Contenido</summary><ol><li><a href="#cuatro-rasgos-de-un-buen-texto-para-a2">Cuatro rasgos de un buen texto para A2</a></li><li><a href="#que-dejar-para-mas-adelante">Qué dejar para más adelante</a></li><li><a href="#paso-a-paso-terminar-un-libro-en-a2">Paso a paso: terminar un libro en A2</a></li><li><a href="#libros-para-leer-en-a2">Libros para leer en A2</a></li><li><a href="#ejemplo-una-frase-tres-niveles">Ejemplo: una frase, tres niveles</a></li><li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li><li><a href="#paginas-relacionadas">Páginas relacionadas</a></li></ol></details></nav>
 <p class="ust">Respuesta breve</p>
 <p>En A2 lo mejor es leer textos breves, adaptados a tu nivel y conocidos: clásicos simplificados, historias ilustradas y relatos cortos con mucho diálogo. Las novelas sin adaptar suelen resultar demasiado pesadas en esta etapa. Leer con audio y terminar un episodio corto cada día es la manera más cómoda de pasar de A2 a B1.</p>
-<h2>Cuatro rasgos de un buen texto para A2</h2>
+<h2 id="cuatro-rasgos-de-un-buen-texto-para-a2">Cuatro rasgos de un buen texto para A2</h2>
 <ul>
 <li><b>Breve.</b> Los episodios que terminas de una sentada te hacen sentir que un libro entero está a tu alcance. Los capítulos largos dispersan la atención en A2.</li>
 <li><b>Adaptado.</b> Las frases deben ser cortas y las palabras, cotidianas. Cuando una página está llena de palabras desconocidas, leer se convierte en un acertijo.</li>
 <li><b>Conocido.</b> Una historia que ya conoces te permite deducir las palabras nuevas por el contexto. Esa es la gran ventaja de los clásicos.</li>
 <li><b>Con apoyos.</b> El dibujo y el audio llevan lo que el texto solo no puede: el dibujo explica la palabra y el audio, la pronunciación.</li>
 </ul>
-<h2>Qué dejar para más adelante</h2>
+<h2 id="que-dejar-para-mas-adelante">Qué dejar para más adelante</h2>
 <p>Las novelas largas en versión original, las columnas de prensa y las series llenas de jerga agotan pronto a un lector de A2. No son malos textos; simplemente llegan demasiado pronto. Guárdalos como meta para B1 o B2. La poesía también cuesta en A2, porque las palabras se usan a menudo fuera de su sentido cotidiano.</p>
-<h2>Paso a paso: terminar un libro en A2</h2>
+<h2 id="paso-a-paso-terminar-un-libro-en-a2">Paso a paso: terminar un libro en A2</h2>
 <ol class="adim">
 <li><b>Elige el libro.</b> Empieza por una obra de dos o tres episodios o por un clásico cuyo argumento conozcas.</li>
 <li><b>Echa primero un vistazo a los dibujos del episodio.</b> Saber más o menos qué va a pasar evita que te pierdas.</li>
@@ -144,7 +165,7 @@ main>ul:not(.liste){padding-left:1.2em}
 <li><b>Apunta de tres a cinco palabras al final.</b> Elige las que más se repiten y repásalas antes del siguiente episodio.</li>
 <li><b>Cuando termines el libro, lee una escena en B1.</b> Es la forma más clara de ver cuánto has avanzado.</li>
 </ol>
-<h2>Libros para leer en A2</h2>
+<h2 id="libros-para-leer-en-a2">Libros para leer en A2</h2>
 <ul>
 <li><a href="/es/leer/platon-magara/">La caverna</a>: solo dos episodios; breve, pero da mucho que pensar.</li>
 <li><a href="/es/leer/canterville-ghost/">El fantasma de Canterville</a> (Oscar Wilde): corto, divertido y con mucho diálogo.</li>
@@ -153,7 +174,7 @@ main>ul:not(.liste){padding-left:1.2em}
 <li><a href="/es/leer/die-verwandlung/">La metamorfosis</a> (Kafka): casi una sola habitación y un vocabulario que se repite.</li>
 </ul>
 <p>Todos estos libros tienen versión A2 en inglés y en alemán. Para ver las listas por idioma, consulta <a href="/es/nivel/a2-ingles/">Lecturas en inglés de nivel A2</a> y <a href="/es/nivel/a2-aleman/">Lecturas en alemán de nivel A2</a>; para consejos según el idioma, tienes <a href="/es/guia/libros-en-ingles-nivel-a2/">Libros en inglés para nivel A2: cuáles leer y cómo empezar</a> y <a href="/es/guia/leer-en-aleman-nivel-a2/">Libros en alemán para nivel A2: cómo empezar a leer en alemán</a>.</p>
-<h2>Ejemplo: una frase, tres niveles</h2>
+<h2 id="ejemplo-una-frase-tres-niveles">Ejemplo: una frase, tres niveles</h2>
 <p>El mismo bocadillo del primer episodio de <a href="/es/leer/platon-magara/">La caverna</a> (Platon), en cada nivel de alemán:</p>
 <table class="sev">
 <tr><th>alemán · Texto completo</th><td lang="de">Und hätte das Gefängnis ein Echo von der Gegenwand, sie hielten die Stimme für die des vorbeiziehenden Schattens.</td></tr>
@@ -161,14 +182,14 @@ main>ul:not(.liste){padding-left:1.2em}
 <tr><th>alemán · A2</th><td lang="de">Wenn die Wand ein Echo gibt, denken sie: Der Schatten spricht.</td></tr>
 </table>
 <p>Tanto el texto completo como la versión B1 usan el Konjunktiv II (hätte, gäbe, hielten), una forma propia de la lengua escrita. La versión A2 la sustituye por un presente sencillo con wenn y convierte la idea en estilo directo: «Der Schatten spricht», la sombra habla. Un lector de A2 entiende esa frase a la primera; el texto completo queda como meta.</p>
-<h2>Preguntas frecuentes</h2>
+<h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
 <h3>¿Qué libros leer con nivel A2?</h3>
 <p>Libros breves y adaptados a tu nivel: clásicos simplificados, historias ilustradas y relatos con mucho diálogo. Si eliges una historia que ya conoces, las palabras desconocidas no te impedirán seguirla.</p>
 <h3>¿Cuánto leer al día en A2?</h3>
 <p>Piensa en minutos más que en páginas: quince o veinte minutos, o un episodio corto, bastan. Lo importante es leer cada día y entender lo que lees.</p>
 <h3>¿Se puede pasar de A2 a B1 leyendo?</h3>
 <p>Leer no basta por sí solo, pero es una de las mejores ayudas: amplía el vocabulario y te familiariza con las estructuras. Junto con hablar y escribir, la lectura regular acelera el paso a B1.</p>
-<h2>Páginas relacionadas</h2>
+<h2 id="paginas-relacionadas">Páginas relacionadas</h2>
 <ul>
 <li><a href="/es/nivel/a2-ingles/">Lecturas en inglés de nivel A2</a></li>
 <li><a href="/es/nivel/a2-aleman/">Lecturas en alemán de nivel A2</a></li>
@@ -180,7 +201,16 @@ main>ul:not(.liste){padding-left:1.2em}
 <p><a href="/es/guia/">Todas las guías</a> · <a href="/es/nivel/">Todas las páginas por nivel</a></p>
 <a class="cta" href="https://play.google.com/store/apps/details?id=com.livrino.app&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dorganik%26utm_content%3Drehber">Descarga Livrino en Google Play<small>Gratis · los 2 primeros episodios de cada libro abiertos · Google Play</small></a>
 </main>
-<footer><div class="kap"><a href="/es/leer/">Libros</a><a href="/es/ayuda/">Ayuda</a><a href="/gizlilik">Privacidad</a><a href="/gizlilik#eliminar">Eliminar tus datos</a><a href="/kosullar">Condiciones</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
+<footer><div class="kap"><a href="/es/leer/">Libros</a><a href="/es/ayuda/">Ayuda</a><a href="/es/guia/livrino-para-profesores/">Docentes</a><a href="/gizlilik">Privacidad</a><a href="/gizlilik#eliminar">Eliminar tus datos</a><a href="/kosullar">Condiciones</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
 <script>(function(){if(!/Android/i.test(navigator.userAgent))return;document.querySelectorAll('a.cta,a.rozet').forEach(function(a){var h=a.href,i=h.indexOf('&referrer=');a.href='intent://details?id=com.livrino.app'+(i<0?'':h.slice(i))+'#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url='+encodeURIComponent(h)+';end';});})();</script>
+<script>
+(function(){var n=document.querySelector('nav.ic-yan');if(!n||!('IntersectionObserver' in window))return;
+var a=n.querySelectorAll('a[href^="#"]'),m={},g=[];
+for(var i=0;i<a.length;i++){var h=document.getElementById(decodeURIComponent(a[i].getAttribute('href').slice(1)));if(h){m[h.id]=a[i];g.push(h);}}
+if(!g.length)return;
+function s(){var c=g[0];for(var i=0;i<g.length;i++){if(g[i].getBoundingClientRect().top<window.innerHeight*0.3)c=g[i];}
+for(var j=0;j<a.length;j++)a[j].removeAttribute('aria-current');if(m[c.id])m[c.id].setAttribute('aria-current','location');}
+var o=new IntersectionObserver(s,{rootMargin:'0px 0px -70% 0px'});for(var k=0;k<g.length;k++)o.observe(g[k]);})();
+</script>
 </body>
 </html>
