@@ -52,6 +52,24 @@ nav.dil{font:600 .9375rem/1 var(--baslik)}
 nav.dil a{color:var(--balon);opacity:.8;text-decoration:none;display:inline-block;padding:10px 7px}
 nav.dil a:hover{opacity:1;text-decoration:underline}
 nav.dil a[aria-current]{opacity:1;box-shadow:inset 0 -2px 0 var(--okra)}
+header.top{flex-wrap:wrap}.ust-sag{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:0 10px}
+a.ogr{color:var(--balon);font:700 .9375rem/1 var(--baslik);text-decoration:none;display:inline-block;padding:10px 8px;
+border:1.5px solid rgba(255,252,246,.45);border-radius:999px}
+a.ogr:hover{border-color:var(--okra);text-decoration:underline}a.ogr[aria-current]{border-color:var(--okra)}
+html{scroll-behavior:smooth}h2[id]{scroll-margin-top:16px}
+nav.ic ol{list-style:none;margin:0;padding:0}
+nav.ic a{display:block;padding:6px 0 6px 12px;border-left:2px solid var(--cizgi);color:var(--murekkep);text-decoration:none;
+font:500 .9375rem/1.35 var(--baslik)}
+nav.ic a:hover{color:var(--bordo);text-decoration:underline}
+nav.ic a[aria-current]{border-left-color:var(--bordo);color:var(--bordo);font-weight:700}
+.ic-b{font:700 .8125rem/1.3 var(--baslik);letter-spacing:.06em;text-transform:uppercase;color:var(--soluk);margin:0 0 8px}
+.ic-yan{display:none}
+nav.ic-dar details{border:1px solid var(--cizgi);border-radius:8px;background:var(--balon);padding:0 14px;margin:0 0 24px}
+nav.ic-dar summary{font:700 1rem/1.3 var(--baslik);padding:12px 30px 12px 0}
+nav.ic-dar ol{padding:0 0 12px}
+@media (min-width:1100px){.ic-dar,.ic-dar-kap{display:none}
+.ic-yan{display:block;position:absolute;top:36px;bottom:64px;left:20px;width:240px}
+.ic-yan .ic-ic{position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto;padding-right:6px}}
 footer{background:var(--bordo-koyu);color:#E6CFCB;font:400 .9375rem/1.6 var(--baslik)}
 footer .kap{max-width:1160px;margin:0 auto;padding:22px 20px 28px;display:flex;flex-wrap:wrap;gap:6px 20px}
 footer a{color:var(--balon)}footer .ph{max-width:1160px;margin:0 auto;padding:0 20px 26px}footer .ph img{display:block}
@@ -147,6 +165,12 @@ dl.olgu dd{margin:0;color:var(--soluk);font-size:1.0625rem}
 .son{background:var(--bordo);color:var(--balon);padding:56px 0 60px}
 .son h2{max-width:18ch}.son p{color:#F3E6E2}
 .son a.cta{margin-bottom:0}
+.ogretmen{display:grid;gap:8px}.ogretmen p{font-size:1.125rem}
+a.dugme{display:inline-block;background:var(--okra);color:var(--murekkep);font:800 1.125rem/1.25 var(--baslik);padding:16px 24px;
+border-radius:14px;text-decoration:none}a.dugme:hover{background:#F2C468}
+.ic-dar-kap{padding-top:28px!important}
+@media (min-width:1100px){.ic-alan{position:relative}.ic-alan .kap{padding-left:270px}
+.ic-alan .ic-yan{top:64px;left:max(20px,calc((100% - 1160px)/2 + 20px));width:210px}}
 @media (max-width:480px){.anlati{font-size:.875rem;padding:8px 10px;width:86%}.anlati .yardim{font-size:.8125rem}}
 @media (min-width:720px){.kosul{grid-template-columns:1.4fr 1fr;gap:48px}dl.olgu div{grid-template-columns:15em 1fr;gap:20px;align-items:baseline}
 .bag{grid-template-columns:1fr 1fr;gap:56px}.nasil{grid-template-columns:1.2fr 1fr;gap:56px;align-items:start}}
@@ -157,7 +181,7 @@ dl.olgu dd{margin:0;color:var(--soluk);font-size:1.0625rem}
 </head>
 <body>
 <a class="atla" href="#icerik">Ir al contenido</a>
-<header class="top"><a class="logo" href="/es/">Livr<i>ino</i></a><nav class="dil" aria-label="Idioma"><a href="/" hreflang="tr" lang="tr">TR</a><a href="/en/" hreflang="en" lang="en">EN</a><a href="/de/" hreflang="de" lang="de">DE</a><a href="/es/" hreflang="es" lang="es" aria-current="page">ES</a></nav></header>
+<header class="top"><a class="logo" href="/es/">Livr<i>ino</i></a><div class="ust-sag"><a class="ogr" href="/es/guia/livrino-para-profesores/">Docentes</a><nav class="dil" aria-label="Idioma"><a href="/" hreflang="tr" lang="tr">TR</a><a href="/en/" hreflang="en" lang="en">EN</a><a href="/de/" hreflang="de" lang="de">DE</a><a href="/es/" hreflang="es" lang="es" aria-current="page">ES</a></nav></div></header>
 <main id="icerik">
 <section class="kahraman koyu">
 <div class="kap">
@@ -182,11 +206,13 @@ dl.olgu dd{margin:0;color:var(--soluk);font-size:1.0625rem}
 </figure>
 </div>
 </section>
-
+<div class="ic-alan">
+<nav class="ic ic-yan" aria-label="Contenido"><div class="ic-ic"><p class="ic-b">Contenido</p><ol><li><a href="#como-funciona">Cómo funciona</a></li><li><a href="#en-la-estanteria">En la estantería</a></li><li><a href="#empieza-gratis">Empieza gratis</a></li><li><a href="#niveles-completo-b1-a2">Niveles: completo, B1, A2</a></li><li><a href="#paginas-por-nivel">Páginas por nivel</a></li><li><a href="#guias">Guías</a></li><li><a href="#para-docentes">Para docentes</a></li><li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li><li><a href="#que-es-livrino">¿Qué es Livrino?</a></li></ol></div></nav>
+<div class="kap ic-dar-kap"><nav class="ic ic-dar" aria-label="Contenido"><details><summary>Contenido</summary><ol><li><a href="#como-funciona">Cómo funciona</a></li><li><a href="#en-la-estanteria">En la estantería</a></li><li><a href="#empieza-gratis">Empieza gratis</a></li><li><a href="#niveles-completo-b1-a2">Niveles: completo, B1, A2</a></li><li><a href="#paginas-por-nivel">Páginas por nivel</a></li><li><a href="#guias">Guías</a></li><li><a href="#para-docentes">Para docentes</a></li><li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li><li><a href="#que-es-livrino">¿Qué es Livrino?</a></li></ol></details></nav></div>
 <section class="blok">
 <div class="kap nasil">
 <div>
-<h2>Cómo funciona</h2>
+<h2 id="como-funciona">Cómo funciona</h2>
 <p class="tanit">Livrino convierte obras clásicas de la literatura en cómics de lectura vertical. Lee la misma escena en español, inglés, alemán o turco, cambia entre texto completo, B1 y A2, escucha cada bocadillo y toca las palabras difíciles. Una historia real en lugar de frases de manual.</p>
 <ol class="adim"><li><h3>Elige dos idiomas</h3><p>Elige el idioma de lectura y un segundo idioma de ayuda; aparece en letra pequeña bajo cada bocadillo.</p></li><li><h3>Elige tu nivel</h3><p>El texto completo son las palabras del autor. B1 y A2 cuentan las mismas escenas de forma más sencilla; cambia cuando quieras.</p></li><li><h3>Escucha y toca</h3><p>Escucha cada bocadillo en voz alta y toca las palabras difíciles. Las notas culturales explican las referencias.</p></li></ol>
 </div>
@@ -196,7 +222,7 @@ dl.olgu dd{margin:0;color:var(--soluk);font-size:1.0625rem}
 
 <section class="blok">
 <div class="kap">
-<h2>En la estantería</h2>
+<h2 id="en-la-estanteria">En la estantería</h2>
 <p class="ust-not">Cada semana llega un clásico nuevo a la estantería. Toca una portada para leer las viñetas del primer episodio en el navegador.</p>
 <ul class="liste">
 <li><a href="/es/leer/platon-magara/"><img src="/oku/img/platon-magara/kapak.webp" width="512" height="640" alt="La caverna – Platon" loading="lazy"><div class="b"><strong>La caverna</strong><span>Platon</span></div></a></li>
@@ -215,7 +241,7 @@ dl.olgu dd{margin:0;color:var(--soluk);font-size:1.0625rem}
 <section class="blok">
 <div class="kap kosul">
 <div>
-<h2>Empieza gratis</h2>
+<h2 id="empieza-gratis">Empieza gratis</h2>
 <dl class="olgu"><div><dt>Los 2 primeros episodios, para todos</dt><dd>En cada libro: todos los idiomas, todos los niveles, con audio y glosario.</dd></div><div><dt>Después, un episodio cada 24 horas en cada libro</dt><dd>Los episodios se desbloquean en orden y se leen en texto completo (o en el nivel más alto si ese idioma no tiene texto completo). Los niveles, el audio y el glosario vienen con Plus.</dd></div><div><dt>Los libros nuevos, primero en Plus</dt><dd>Los 2 primeros episodios de un libro nuevo se abren enseguida; el resto es solo para Plus durante los primeros 7 días.</dd></div><div><dt>Sin anuncios ni cuenta</dt><dd>Empieza a leer sin registrarte.</dd></div><div><dt>Lectura sin conexión</dt><dd>Lee los episodios descargados sin internet.</dd></div></dl>
 </div>
 <aside class="plus" aria-labelledby="plus-b">
@@ -229,9 +255,9 @@ dl.olgu dd{margin:0;color:var(--soluk);font-size:1.0625rem}
 <section class="blok">
 <div class="kap bag">
 <div>
-<h2>Niveles: completo, B1, A2</h2>
+<h2 id="niveles-completo-b1-a2">Niveles: completo, B1, A2</h2>
 <p>A2 es nivel básico y B1 intermedio según el Marco Común Europeo (MCER). Baja un nivel cuando te atasques y sube cuando te resulte fácil. En cada página de libro verás una frase en los tres niveles.</p>
-<h2>Páginas por nivel</h2>
+<h2 id="paginas-por-nivel">Páginas por nivel</h2>
 <ul>
 <li><a href="/es/nivel/a2-ingles/">Lecturas en inglés de nivel A2</a></li>
 <li><a href="/es/nivel/b1-ingles/">Lecturas en inglés de nivel B1</a></li>
@@ -241,7 +267,7 @@ dl.olgu dd{margin:0;color:var(--soluk);font-size:1.0625rem}
 <p><a href="/es/nivel/">Todas las páginas por nivel</a></p>
 </div>
 <div>
-<h2>Guías</h2>
+<h2 id="guias">Guías</h2>
 <ul>
 <li><a href="/es/guia/niveles-a2-b1/">¿Qué significan A2 y B1? Descubre tu nivel y empieza con el libro adecuado</a></li>
 <li><a href="/es/guia/aprender-idiomas-con-comics/">Aprender idiomas con cómics: por qué funciona y cómo hacerlo</a></li>
@@ -257,8 +283,16 @@ dl.olgu dd{margin:0;color:var(--soluk);font-size:1.0625rem}
 </section>
 
 <section class="blok">
+<div class="kap ogretmen">
+<h2 id="para-docentes">Para docentes</h2>
+<p>Usa Livrino en clase para lectura compartida, lectura graduada y trabajo de vocabulario. Los docentes que se registran reciben un código gratuito de 30 días de Livrino Plus, además de fichas de trabajo imprimibles y planes de clase.</p>
+<p><a class="dugme" href="/es/guia/livrino-para-profesores/#kayit">Pide tu código gratuito de docente</a></p>
+</div>
+</section>
+
+<section class="blok">
 <div class="kap sss">
-<h2>Preguntas frecuentes</h2>
+<h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
 <details><summary>¿Qué significan Completo, B1 y A2?</summary><p>Completo es el texto entero: las frases del propio autor o nuestra traducción completa. B1 y A2 cuentan las mismas escenas con un lenguaje más sencillo para estudiantes; A2 es el más fácil. Puedes cambiar el idioma y el nivel en cualquier momento con los selectores de arriba.</p></details>
 <details><summary>¿En qué idiomas puedo leer?</summary><p>Los libros se pueden leer en turco, inglés, alemán y español. En la página de cada libro verás qué niveles tiene cada idioma.</p></details>
 <details><summary>¿Qué capítulos son gratuitos?</summary><p>Los 2 primeros capítulos de cada libro están abiertos en todos los idiomas y niveles, con audio.</p></details>
@@ -268,20 +302,21 @@ dl.olgu dd{margin:0;color:var(--soluk);font-size:1.0625rem}
 
 <section class="blok">
 <div class="kap nedir">
-<h2>¿Qué es Livrino?</h2>
+<h2 id="que-es-livrino">¿Qué es Livrino?</h2>
 <p>Livrino es una app para Android que convierte novelas clásicas en cómics verticales en inglés, turco, alemán y español, para leer en nivel A2, B1 o texto completo, con audio. La app es gratis en Google Play; los 2 primeros episodios de cada libro están abiertos para todos.</p>
 </div>
 </section>
+</div>
 
 <section class="son koyu">
 <div class="kap">
-<h2>Lee gratis los dos primeros episodios</h2>
+<h2 id="lee-gratis-los-dos-primeros-episodios">Lee gratis los dos primeros episodios</h2>
 <p>Elige un libro, ajusta tu nivel y escucha la primera página.</p>
 <a class="cta" href="https://play.google.com/store/apps/details?id=com.livrino.app&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dorganik%26utm_content%3Dana">Descarga Livrino en Google Play<small>Gratis · los 2 primeros episodios de cada libro abiertos · Google Play</small></a>
 </div>
 </section>
 </main>
-<footer><div class="kap"><a href="/es/leer/">Libros</a><a href="/es/ayuda/">Ayuda</a><a href="/gizlilik">Privacidad</a><a href="/gizlilik#eliminar">Eliminar tus datos</a><a href="/kosullar">Condiciones</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
+<footer><div class="kap"><a href="/es/leer/">Libros</a><a href="/es/ayuda/">Ayuda</a><a href="/es/guia/livrino-para-profesores/">Docentes</a><a href="/gizlilik">Privacidad</a><a href="/gizlilik#eliminar">Eliminar tus datos</a><a href="/kosullar">Condiciones</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
 <script>(function(){if(!/Android/i.test(navigator.userAgent))return;document.querySelectorAll('a.cta,a.rozet').forEach(function(a){var h=a.href,i=h.indexOf('&referrer=');a.href='intent://details?id=com.livrino.app'+(i<0?'':h.slice(i))+'#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url='+encodeURIComponent(h)+';end';});})();</script>
 <script>
 (function(){var D={"m": {"tr": {"native": "Köşeden iki kapı ötede uğursuz bir bina vardı. Ne zili ne tokmağı olan kapısının boyası kabarmış, lekelenmişti."}, "en": {"A2": "Near the corner there was a dark, ugly building. Its door had no bell and no knocker.", "B1": "Two doors from the corner stood a sinister building. Its door had neither bell nor knocker, and its paint was blistered and stained.", "native": "A certain sinister block of building thrust forward its gable on the street… The door, which was equipped with neither bell nor knocker, was blistered and distained."}, "de": {"A2": "Nicht weit von der Ecke stand ein dunkles Haus. Die Tür hatte keine Klingel und keinen Türklopfer.", "B1": "Zwei Türen von der Ecke stand ein unheimliches Gebäude. Seine Tür hatte weder Klingel noch Türklopfer, und die Farbe war voller Blasen und Flecken.", "native": "… schob ein gewisser finsterer Gebäudeblock seinen Giebel in die Straße vor … Die Tür, die weder Klingel noch Türklopfer besaß, war voller Blasen und verfärbt."}, "es": {"A2": "Cerca de la esquina había un edificio oscuro y feo. Su puerta no tenía timbre ni aldaba.", "B1": "A dos puertas de la esquina se alzaba un edificio siniestro. Su puerta no tenía ni timbre ni aldaba, y la pintura estaba levantada y manchada."}}, "s": "es"},M=D.m,S=D.s,f=document.getElementById('secici'),ana=document.getElementById('ana'),
@@ -294,6 +329,15 @@ var y=d!==S?S:(S!=='en'?'en':'es');
 function w(){ana.textContent=M[d][s];ana.lang=d;yr.textContent=M[y][best(y)];yr.lang=y;k.classList.remove('degisiyor');}
 if(!h){w();h=true;return;}k.classList.add('degisiyor');setTimeout(w,140);}
 f.addEventListener('change',g);g();})();
+</script>
+<script>
+(function(){var n=document.querySelector('nav.ic-yan');if(!n||!('IntersectionObserver' in window))return;
+var a=n.querySelectorAll('a[href^="#"]'),m={},g=[];
+for(var i=0;i<a.length;i++){var h=document.getElementById(decodeURIComponent(a[i].getAttribute('href').slice(1)));if(h){m[h.id]=a[i];g.push(h);}}
+if(!g.length)return;
+function s(){var c=g[0];for(var i=0;i<g.length;i++){if(g[i].getBoundingClientRect().top<window.innerHeight*0.3)c=g[i];}
+for(var j=0;j<a.length;j++)a[j].removeAttribute('aria-current');if(m[c.id])m[c.id].setAttribute('aria-current','location');}
+var o=new IntersectionObserver(s,{rootMargin:'0px 0px -70% 0px'});for(var k=0;k<g.length;k++)o.observe(g[k]);})();
 </script>
 </body>
 </html>
