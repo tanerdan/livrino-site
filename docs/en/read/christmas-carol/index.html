@@ -49,6 +49,24 @@ nav.dil{font:600 .9375rem/1 var(--baslik)}
 nav.dil a{color:var(--balon);opacity:.8;text-decoration:none;display:inline-block;padding:10px 7px}
 nav.dil a:hover{opacity:1;text-decoration:underline}
 nav.dil a[aria-current]{opacity:1;box-shadow:inset 0 -2px 0 var(--okra)}
+header.top{flex-wrap:wrap}.ust-sag{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:0 10px}
+a.ogr{color:var(--balon);font:700 .9375rem/1 var(--baslik);text-decoration:none;display:inline-block;padding:10px 8px;
+border:1.5px solid rgba(255,252,246,.45);border-radius:999px}
+a.ogr:hover{border-color:var(--okra);text-decoration:underline}a.ogr[aria-current]{border-color:var(--okra)}
+html{scroll-behavior:smooth}h2[id]{scroll-margin-top:16px}
+nav.ic ol{list-style:none;margin:0;padding:0}
+nav.ic a{display:block;padding:6px 0 6px 12px;border-left:2px solid var(--cizgi);color:var(--murekkep);text-decoration:none;
+font:500 .9375rem/1.35 var(--baslik)}
+nav.ic a:hover{color:var(--bordo);text-decoration:underline}
+nav.ic a[aria-current]{border-left-color:var(--bordo);color:var(--bordo);font-weight:700}
+.ic-b{font:700 .8125rem/1.3 var(--baslik);letter-spacing:.06em;text-transform:uppercase;color:var(--soluk);margin:0 0 8px}
+.ic-yan{display:none}
+nav.ic-dar details{border:1px solid var(--cizgi);border-radius:8px;background:var(--balon);padding:0 14px;margin:0 0 24px}
+nav.ic-dar summary{font:700 1rem/1.3 var(--baslik);padding:12px 30px 12px 0}
+nav.ic-dar ol{padding:0 0 12px}
+@media (min-width:1100px){.ic-dar,.ic-dar-kap{display:none}
+.ic-yan{display:block;position:absolute;top:36px;bottom:64px;left:20px;width:240px}
+.ic-yan .ic-ic{position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto;padding-right:6px}}
 footer{background:var(--bordo-koyu);color:#E6CFCB;font:400 .9375rem/1.6 var(--baslik)}
 footer .kap{max-width:1160px;margin:0 auto;padding:22px 20px 28px;display:flex;flex-wrap:wrap;gap:6px 20px}
 footer a{color:var(--balon)}footer .ph{max-width:1160px;margin:0 auto;padding:0 20px 26px}footer .ph img{display:block}
@@ -80,6 +98,7 @@ ul.liste .b span[lang]{color:var(--murekkep)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 main{max-width:800px;margin:0 auto;padding:36px 20px 64px}
+@media (min-width:1100px){main.ic-var{position:relative;max-width:1100px;padding-left:300px}}
 main p,main li{max-width:66ch}
 h1{font-size:clamp(2rem,1.4rem + 2.6vw,3rem);margin:.1em 0 .4em}
 h1 small{display:block;font:italic 400 1.25rem/1.4 var(--govde);letter-spacing:0;color:var(--soluk);margin-top:8px}
@@ -120,9 +139,11 @@ main>ul:not(.liste){padding-left:1.2em}
 </head>
 <body>
 <a class="atla" href="#icerik">Skip to content</a>
-<header class="top"><a class="logo" href="/en/">Livr<i>ino</i></a><nav class="dil" aria-label="Language"><a href="/oku/christmas-carol/" hreflang="tr" lang="tr">TR</a><a href="/en/read/christmas-carol/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/de/lesen/christmas-carol/" hreflang="de" lang="de">DE</a><a href="/es/leer/christmas-carol/" hreflang="es" lang="es">ES</a></nav></header>
-<main id="icerik">
+<header class="top"><a class="logo" href="/en/">Livr<i>ino</i></a><div class="ust-sag"><a class="ogr" href="/en/guide/livrino-for-teachers/">Teachers</a><nav class="dil" aria-label="Language"><a href="/oku/christmas-carol/" hreflang="tr" lang="tr">TR</a><a href="/en/read/christmas-carol/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/de/lesen/christmas-carol/" hreflang="de" lang="de">DE</a><a href="/es/leer/christmas-carol/" hreflang="es" lang="es">ES</a></nav></div></header>
+<main id="icerik" class="ic-var">
 <h1>A Christmas Carol</h1>
+<nav class="ic ic-yan" aria-label="Contents"><div class="ic-ic"><p class="ic-b">Contents</p><ol><li><a href="#what-the-book-is-about">What the book is about</a></li><li><a href="#one-sentence-three-levels">One sentence, three levels</a></li><li><a href="#free-first-episode-marley-was-dead">Free first episode: Marley Was Dead</a></li><li><a href="#about-the-author-charles-dickens">About the author: Charles Dickens</a></li><li><a href="#read-this-book-at-your-level">Read this book at your level</a></li><li><a href="#more-books">More books</a></li></ol></div></nav>
+<nav class="ic ic-dar" aria-label="Contents"><details><summary>Contents</summary><ol><li><a href="#what-the-book-is-about">What the book is about</a></li><li><a href="#one-sentence-three-levels">One sentence, three levels</a></li><li><a href="#free-first-episode-marley-was-dead">Free first episode: Marley Was Dead</a></li><li><a href="#about-the-author-charles-dickens">About the author: Charles Dickens</a></li><li><a href="#read-this-book-at-your-level">Read this book at your level</a></li><li><a href="#more-books">More books</a></li></ol></details></nav>
 <p class="by">Charles Dickens (1812–1870) · 1843 · 8 episodes</p>
 <div class="hero">
 <img src="/oku/img/christmas-carol/kapak.webp" width="512" height="640" alt="A Christmas Carol – Livrino">
@@ -131,10 +152,10 @@ main>ul:not(.liste){padding-left:1.2em}
 <p class="by">English (Full text, A2, B1) · Turkish (Full text) · Spanish (A2, B1) · German (Full text, A2, B1)</p>
 </div>
 </div>
-<h2>What the book is about</h2>
+<h2 id="what-the-book-is-about">What the book is about</h2>
 <p>London, 1843, Christmas Eve. Ebenezer Scrooge is the meanest man in the city: he turns down his nephew&#x27;s invitation, keeps his clerk Bob Cratchit working in a cold office and sends away anyone collecting for the poor. That night the ghost of his old partner Marley appears in chains with a warning: three more spirits will come. A journey through Christmases past, present and yet to come shows Scrooge his life from places he has never looked. The best-loved Christmas story of all.</p>
 <a class="cta" href="https://play.google.com/store/apps/details?id=com.livrino.app&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dorganik%26utm_content%3Dkitap">Continue reading in the app<small>Free · first 2 episodes of every book open · Google Play</small></a>
-<h2>One sentence, three levels</h2>
+<h2 id="one-sentence-three-levels">One sentence, three levels</h2>
 <p>On Livrino every balloon can be read in several languages and levels. A sentence from this book&#x27;s first episode:</p>
 <table class="sev">
 <tr><th>English · Full text</th><td lang="en">A poor excuse for picking a man&#x27;s pocket every twenty-fifth of December!… Be here all the earlier next morning.</td></tr>
@@ -147,7 +168,7 @@ main>ul:not(.liste){padding-left:1.2em}
 <tr><th>Spanish · B1</th><td lang="es">¡Pobre excusa para vaciarle el bolsillo a un hombre cada veinticinco de diciembre! Venga más temprano al día siguiente.</td></tr>
 <tr><th>Spanish · A2</th><td lang="es">¡Mala excusa para robarme cada 25 de diciembre! Venga temprano al día siguiente.</td></tr>
 </table>
-<h2>Free first episode: Marley Was Dead</h2>
+<h2 id="free-first-episode-marley-was-dead">Free first episode: Marley Was Dead</h2>
 <figure class="kare"><img src="/oku/img/christmas-carol/p01.webp" width="720" height="900" alt="An old warehouse door in a narrow foggy court, a faded unreadable board above it.">
 <figcaption>
 <div class="bl" lang="en"><b>EN</b>Marley was dead: to begin with… Scrooge and he were partners for I don&#x27;t know how many years.<span class="ik" lang="tr"><b>TR</b>Marley ölmüştü; en başta bunu bilmek gerek. Scrooge&#x27;la yıllarca ortak olmuşlardı.</span></div>
@@ -174,9 +195,9 @@ main>ul:not(.liste){padding-left:1.2em}
 <figcaption>
 </figcaption></figure>
 <a class="cta" href="https://play.google.com/store/apps/details?id=com.livrino.app&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dorganik%26utm_content%3Dkitap">Continue reading in the app<small>Free · first 2 episodes of every book open · Google Play</small></a>
-<h2>About the author: Charles Dickens</h2>
+<h2 id="about-the-author-charles-dickens">About the author: Charles Dickens</h2>
 <p>Charles Dickens (1812–1870) was an English novelist. He worked in a factory as a child and wrote about London&#x27;s poor, orphans and injustice through vivid characters.</p>
-<h2>Read this book at your level</h2>
+<h2 id="read-this-book-at-your-level">Read this book at your level</h2>
 <ul>
 <li><a href="/en/level/a2-english/">English reading at A2 level</a></li>
 <li><a href="/en/level/b1-english/">English reading at B1 level</a></li>
@@ -187,7 +208,7 @@ main>ul:not(.liste){padding-left:1.2em}
 <li><a href="/en/guide/learn-english-with-classic-novels/">Learning English with classic novels: which book and which level to start with</a></li>
 <li><a href="/en/guide/what-to-read-at-a2/">What to read at A2 level: short classics for beginners</a></li>
 </ul>
-<h2>More books</h2>
+<h2 id="more-books">More books</h2>
 <ul>
 <li><a href="/en/read/platon-magara/">The Cave</a> – Platon</li>
 <li><a href="/en/read/belye-nochi/">White Nights</a> – Fyodor Dostoyevsky</li>
@@ -197,7 +218,16 @@ main>ul:not(.liste){padding-left:1.2em}
 <li><a href="/en/read/jekyll-hyde/">Strange Case of Dr Jekyll and Mr Hyde</a> – Robert Louis Stevenson</li>
 </ul>
 </main>
-<footer><div class="kap"><a href="/en/read/">Books</a><a href="/en/help/">Help</a><a href="/gizlilik">Privacy</a><a href="/gizlilik#delete">Deleting your data</a><a href="/kosullar">Terms</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
+<footer><div class="kap"><a href="/en/read/">Books</a><a href="/en/help/">Help</a><a href="/en/guide/livrino-for-teachers/">Teachers</a><a href="/gizlilik">Privacy</a><a href="/gizlilik#delete">Deleting your data</a><a href="/kosullar">Terms</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
 <script>(function(){if(!/Android/i.test(navigator.userAgent))return;document.querySelectorAll('a.cta,a.rozet').forEach(function(a){var h=a.href,i=h.indexOf('&referrer=');a.href='intent://details?id=com.livrino.app'+(i<0?'':h.slice(i))+'#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url='+encodeURIComponent(h)+';end';});})();</script>
+<script>
+(function(){var n=document.querySelector('nav.ic-yan');if(!n||!('IntersectionObserver' in window))return;
+var a=n.querySelectorAll('a[href^="#"]'),m={},g=[];
+for(var i=0;i<a.length;i++){var h=document.getElementById(decodeURIComponent(a[i].getAttribute('href').slice(1)));if(h){m[h.id]=a[i];g.push(h);}}
+if(!g.length)return;
+function s(){var c=g[0];for(var i=0;i<g.length;i++){if(g[i].getBoundingClientRect().top<window.innerHeight*0.3)c=g[i];}
+for(var j=0;j<a.length;j++)a[j].removeAttribute('aria-current');if(m[c.id])m[c.id].setAttribute('aria-current','location');}
+var o=new IntersectionObserver(s,{rootMargin:'0px 0px -70% 0px'});for(var k=0;k<g.length;k++)o.observe(g[k]);})();
+</script>
 </body>
 </html>
