@@ -49,6 +49,24 @@ nav.dil{font:600 .9375rem/1 var(--baslik)}
 nav.dil a{color:var(--balon);opacity:.8;text-decoration:none;display:inline-block;padding:10px 7px}
 nav.dil a:hover{opacity:1;text-decoration:underline}
 nav.dil a[aria-current]{opacity:1;box-shadow:inset 0 -2px 0 var(--okra)}
+header.top{flex-wrap:wrap}.ust-sag{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:0 10px}
+a.ogr{color:var(--balon);font:700 .9375rem/1 var(--baslik);text-decoration:none;display:inline-block;padding:10px 8px;
+border:1.5px solid rgba(255,252,246,.45);border-radius:999px}
+a.ogr:hover{border-color:var(--okra);text-decoration:underline}a.ogr[aria-current]{border-color:var(--okra)}
+html{scroll-behavior:smooth}h2[id]{scroll-margin-top:16px}
+nav.ic ol{list-style:none;margin:0;padding:0}
+nav.ic a{display:block;padding:6px 0 6px 12px;border-left:2px solid var(--cizgi);color:var(--murekkep);text-decoration:none;
+font:500 .9375rem/1.35 var(--baslik)}
+nav.ic a:hover{color:var(--bordo);text-decoration:underline}
+nav.ic a[aria-current]{border-left-color:var(--bordo);color:var(--bordo);font-weight:700}
+.ic-b{font:700 .8125rem/1.3 var(--baslik);letter-spacing:.06em;text-transform:uppercase;color:var(--soluk);margin:0 0 8px}
+.ic-yan{display:none}
+nav.ic-dar details{border:1px solid var(--cizgi);border-radius:8px;background:var(--balon);padding:0 14px;margin:0 0 24px}
+nav.ic-dar summary{font:700 1rem/1.3 var(--baslik);padding:12px 30px 12px 0}
+nav.ic-dar ol{padding:0 0 12px}
+@media (min-width:1100px){.ic-dar,.ic-dar-kap{display:none}
+.ic-yan{display:block;position:absolute;top:36px;bottom:64px;left:20px;width:240px}
+.ic-yan .ic-ic{position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto;padding-right:6px}}
 footer{background:var(--bordo-koyu);color:#E6CFCB;font:400 .9375rem/1.6 var(--baslik)}
 footer .kap{max-width:1160px;margin:0 auto;padding:22px 20px 28px;display:flex;flex-wrap:wrap;gap:6px 20px}
 footer a{color:var(--balon)}footer .ph{max-width:1160px;margin:0 auto;padding:0 20px 26px}footer .ph img{display:block}
@@ -80,6 +98,7 @@ ul.liste .b span[lang]{color:var(--murekkep)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 main{max-width:800px;margin:0 auto;padding:36px 20px 64px}
+@media (min-width:1100px){main.ic-var{position:relative;max-width:1100px;padding-left:300px}}
 main p,main li{max-width:66ch}
 h1{font-size:clamp(2rem,1.4rem + 2.6vw,3rem);margin:.1em 0 .4em}
 h1 small{display:block;font:italic 400 1.25rem/1.4 var(--govde);letter-spacing:0;color:var(--soluk);margin-top:8px}
@@ -120,20 +139,22 @@ main>ul:not(.liste){padding-left:1.2em}
 </head>
 <body>
 <a class="atla" href="#icerik">Zum Inhalt</a>
-<header class="top"><a class="logo" href="/de/">Livr<i>ino</i></a><nav class="dil" aria-label="Sprache"><a href="/de/ratgeber/englisch-lesen-auf-a2-niveau/" hreflang="de" lang="de" aria-current="page">DE</a><a href="/es/guia/libros-en-ingles-nivel-a2/" hreflang="es" lang="es">ES</a></nav></header>
-<main id="icerik">
+<header class="top"><a class="logo" href="/de/">Livr<i>ino</i></a><div class="ust-sag"><a class="ogr" href="/de/ratgeber/livrino-fuer-lehrkraefte/">Lehrkräfte</a><nav class="dil" aria-label="Sprache"><a href="/de/ratgeber/englisch-lesen-auf-a2-niveau/" hreflang="de" lang="de" aria-current="page">DE</a><a href="/es/guia/libros-en-ingles-nivel-a2/" hreflang="es" lang="es">ES</a></nav></div></header>
+<main id="icerik" class="ic-var">
 <h1>Englisch lesen auf A2-Niveau: Bücher und Tipps für den Einstieg</h1>
+<nav class="ic ic-yan" aria-label="Inhalt"><div class="ic-ic"><p class="ic-b">Inhalt</p><ol><li><a href="#welches-buch-passt-zu-a2">Welches Buch passt zu A2?</a></li><li><a href="#buecher-auf-englisch-a2">Bücher auf Englisch, A2</a></li><li><a href="#so-liest-du-am-besten">So liest du am besten</a></li><li><a href="#mit-livrino">Mit Livrino</a></li><li><a href="#beispiel-ein-satz-drei-niveaus">Beispiel: ein Satz, drei Niveaus</a></li><li><a href="#haeufige-fragen">Häufige Fragen</a></li><li><a href="#weiterlesen">Weiterlesen</a></li></ol></div></nav>
+<nav class="ic ic-dar" aria-label="Inhalt"><details><summary>Inhalt</summary><ol><li><a href="#welches-buch-passt-zu-a2">Welches Buch passt zu A2?</a></li><li><a href="#buecher-auf-englisch-a2">Bücher auf Englisch, A2</a></li><li><a href="#so-liest-du-am-besten">So liest du am besten</a></li><li><a href="#mit-livrino">Mit Livrino</a></li><li><a href="#beispiel-ein-satz-drei-niveaus">Beispiel: ein Satz, drei Niveaus</a></li><li><a href="#haeufige-fragen">Häufige Fragen</a></li><li><a href="#weiterlesen">Weiterlesen</a></li></ol></details></nav>
 <p class="ust">Kurz gesagt</p>
 <p>Um auf A2 Englisch zu lesen, wählst du ein kurzes, ans Niveau angepasstes Buch mit vielen Dialogen, etwa Oscar Wildes Das Gespenst von Canterville, und liest es mit Audio. Weil die englische Schreibung den Klang oft nicht verrät, ist Mitlesen beim Hören auf diesem Niveau besonders wichtig. Eine kurze Folge pro Tag genügt, um dranzubleiben.</p>
 <p>Auf A2 verstehst du im Englischen einfache Sätze und kommst im Alltag zurecht. Ein Buch hilft jetzt, Wörter und Strukturen zu festigen. Die Hürde im Englischen ist eine andere als im Deutschen: Die Schreibung verrät kaum, wie ein Wort klingt. Deshalb zählen die Buchauswahl und ein Hörtext zum Mitlesen.</p>
-<h2>Welches Buch passt zu A2?</h2>
+<h2 id="welches-buch-passt-zu-a2">Welches Buch passt zu A2?</h2>
 <ul>
 <li><b>Kurz.</b> Ein fertig gelesenes kleines Buch motiviert mehr als ein dicker Roman, den man abbricht.</li>
 <li><b>Bekannte Handlung.</b> Wer die Geschichte kennt, kann unbekannte Wörter aus dem Zusammenhang erraten.</li>
 <li><b>Viel Dialog.</b> Wörtliche Rede ist knapp und alltagsnah.</li>
 <li><b>Ans Niveau angepasst.</b> Ein unbearbeiteter Roman ist auf A2 meist zu dicht.</li>
 </ul>
-<h2>Bücher auf Englisch, A2</h2>
+<h2 id="buecher-auf-englisch-a2">Bücher auf Englisch, A2</h2>
 <p>Für alle gibt es eine englische A2-Fassung. Die ersten vier wurden ursprünglich auf Englisch geschrieben, die übrigen kommen als Übersetzungen, grob vom kürzesten zum längsten:</p>
 <ul>
 <li><a href="/de/lesen/canterville-ghost/">Das Gespenst von Canterville</a> (Oscar Wilde): kurz, witzig, viele Dialoge.</li>
@@ -145,7 +166,7 @@ main>ul:not(.liste){padding-left:1.2em}
 <li><a href="/de/lesen/die-verwandlung/">Die Verwandlung</a> (Kafka): fast nur ein Zimmer und ein sich wiederholender Wortschatz.</li>
 </ul>
 <p>Zusammen findest du sie auf der Seite <a href="/de/niveau/a2-englisch/">Englisch A2</a>.</p>
-<h2>So liest du am besten</h2>
+<h2 id="so-liest-du-am-besten">So liest du am besten</h2>
 <ul>
 <li><b>Lesen und gleichzeitig hören.</b> Wörter wie <i>though</i>, <i>through</i> und <i>enough</i> reimen sich nicht, obwohl sie so aussehen. Wer den Text beim Hören verfolgt, lernt Klang und Schreibung zusammen.</li>
 <li><b>Verwandte Wörter nutzen.</b> Water, house, hand, book, summer: Vieles ist dir aus dem Deutschen vertraut. Das ist ein echter Vorsprung.</li>
@@ -154,9 +175,9 @@ main>ul:not(.liste){padding-left:1.2em}
 <li><b>Verben mit Partikel beachten.</b> <i>Look for</i>, <i>give up</i>, <i>turn on</i> lassen sich nicht Wort für Wort erschließen. Am besten lernst du sie im ganzen Satz.</li>
 </ul>
 <p>Unsicher beim Niveau? Lies <a href="/de/ratgeber/sprachniveau-a2-b1/">Was bedeuten A2 und B1?</a></p>
-<h2>Mit Livrino</h2>
+<h2 id="mit-livrino">Mit Livrino</h2>
 <p>Bei Livrino sind diese Bücher vertikal gelesene Comics, jede Sprechblase ist vertont. Du liest das Englische auf A2, B1 oder als Volltext und blendest Deutsch darunter ein. Die ersten zwei Folgen jedes Buches sind gratis.</p>
-<h2>Beispiel: ein Satz, drei Niveaus</h2>
+<h2 id="beispiel-ein-satz-drei-niveaus">Beispiel: ein Satz, drei Niveaus</h2>
 <p>Dieselbe Sprechblase aus der ersten Folge von <a href="/de/lesen/christmas-carol/">Eine Weihnachtsgeschichte</a> (Charles Dickens), auf jedem Niveau (Englisch):</p>
 <table class="sev">
 <tr><th>Englisch · Volltext</th><td lang="en">A poor excuse for picking a man&#x27;s pocket every twenty-fifth of December!… Be here all the earlier next morning.</td></tr>
@@ -165,14 +186,14 @@ main>ul:not(.liste){padding-left:1.2em}
 <tr><th>Deutsch · Übersetzung</th><td lang="de">Eine armselige Ausrede, um einem Mann an jedem fünfundzwanzigsten Dezember die Tasche zu leeren! … Seien Sie am Morgen darauf umso früher hier.</td></tr>
 </table>
 <p>Die B1-Fassung übernimmt Dickens fast wörtlich, denn der Satz ist schon kurz. Die eigentliche Arbeit steckt in A2: Die Redewendung „picking a man's pocket“ wird zu „take my money“, „be here all the earlier“ zu „come early“. So gehen die Niveaus oft vor: B1 bewahrt die Stimme des Autors, A2 löst die Redewendungen auf.</p>
-<h2>Häufige Fragen</h2>
+<h2 id="haeufige-fragen">Häufige Fragen</h2>
 <h3>Welches englische Buch eignet sich für A2?</h3>
 <p>Ein kurzes, angepasstes Buch mit vielen Dialogen und einer bekannten Handlung. Das Gespenst von Canterville und Eine Weihnachtsgeschichte sind gute erste Bücher; danach passen Dr. Jekyll und Mr. Hyde oder Der Hund der Baskervilles.</p>
 <h3>Warum ist Hören beim Englischlesen so wichtig?</h3>
 <p>Weil Schreibung und Aussprache im Englischen oft auseinandergehen: though, through und enough sehen ähnlich aus, klingen aber ganz verschieden. Wer beim Lesen mithört, verknüpft Schriftbild und Klang von Anfang an richtig.</p>
 <h3>Hilft mir Deutsch beim Englischlesen?</h3>
 <p>Ja, viele Grundwörter sind verwandt (Haus und house, Wasser und water). Vorsicht aber bei falschen Freunden: „gift“ ist ein Geschenk und kein Gift, „handy“ heißt praktisch. Auch die Wortstellung im Nebensatz ist anders als im Deutschen.</p>
-<h2>Weiterlesen</h2>
+<h2 id="weiterlesen">Weiterlesen</h2>
 <ul>
 <li><a href="/de/niveau/a2-englisch/">Englisch lesen auf Niveau A2</a></li>
 <li><a href="/de/niveau/b1-englisch/">Englisch lesen auf Niveau B1</a></li>
@@ -184,7 +205,16 @@ main>ul:not(.liste){padding-left:1.2em}
 <p><a href="/de/ratgeber/">Alle Ratgeber</a> · <a href="/de/niveau/">Alle Niveau-Seiten</a></p>
 <a class="cta" href="https://play.google.com/store/apps/details?id=com.livrino.app&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dorganik%26utm_content%3Drehber">Livrino bei Google Play laden<small>Gratis · die ersten 2 Folgen jedes Buches offen · Google Play</small></a>
 </main>
-<footer><div class="kap"><a href="/de/lesen/">Bücher</a><a href="/de/hilfe/">Hilfe</a><a href="/gizlilik">Datenschutz</a><a href="/gizlilik#loeschen">Daten löschen lassen</a><a href="/kosullar">Bedingungen</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
+<footer><div class="kap"><a href="/de/lesen/">Bücher</a><a href="/de/hilfe/">Hilfe</a><a href="/de/ratgeber/livrino-fuer-lehrkraefte/">Lehrkräfte</a><a href="/gizlilik">Datenschutz</a><a href="/gizlilik#loeschen">Daten löschen lassen</a><a href="/kosullar">Bedingungen</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
 <script>(function(){if(!/Android/i.test(navigator.userAgent))return;document.querySelectorAll('a.cta,a.rozet').forEach(function(a){var h=a.href,i=h.indexOf('&referrer=');a.href='intent://details?id=com.livrino.app'+(i<0?'':h.slice(i))+'#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url='+encodeURIComponent(h)+';end';});})();</script>
+<script>
+(function(){var n=document.querySelector('nav.ic-yan');if(!n||!('IntersectionObserver' in window))return;
+var a=n.querySelectorAll('a[href^="#"]'),m={},g=[];
+for(var i=0;i<a.length;i++){var h=document.getElementById(decodeURIComponent(a[i].getAttribute('href').slice(1)));if(h){m[h.id]=a[i];g.push(h);}}
+if(!g.length)return;
+function s(){var c=g[0];for(var i=0;i<g.length;i++){if(g[i].getBoundingClientRect().top<window.innerHeight*0.3)c=g[i];}
+for(var j=0;j<a.length;j++)a[j].removeAttribute('aria-current');if(m[c.id])m[c.id].setAttribute('aria-current','location');}
+var o=new IntersectionObserver(s,{rootMargin:'0px 0px -70% 0px'});for(var k=0;k<g.length;k++)o.observe(g[k]);})();
+</script>
 </body>
 </html>
