@@ -101,6 +101,19 @@ table.sev th{font:700 .875rem/1.5 var(--baslik);color:var(--bordo);white-space:n
 ol.adim{padding-left:22px}ol.adim li{margin-bottom:10px}
 .ust{font:600 .9375rem/1.4 var(--baslik);color:var(--bordo);margin:22px 0 6px}
 main>ul:not(.liste){padding-left:1.2em}
+/* 03.12.2026 öğretmen kayıt formu (site_ogretmen_form.py) */
+.ogf{max-width:560px;background:var(--balon);border:1px solid var(--cizgi);border-radius:10px;padding:20px 20px 8px;margin:18px 0 28px;font:400 1rem/1.5 var(--baslik)}
+.ogf[hidden]{display:none}
+.ogf label{display:block;font-weight:600;margin:12px 0 4px}
+.ogf input[type=text],.ogf input[type=email],.ogf select,.ogf textarea{box-sizing:border-box;width:100%;font:inherit;padding:10px 12px;border:1px solid #8E8578;border-radius:6px;background:#fff;color:var(--murekkep)}
+.ogf textarea{resize:vertical}
+.ogf .ogf-riza{display:flex;gap:10px;align-items:flex-start;margin:16px 0 4px}
+.ogf .ogf-riza input{margin-top:5px;width:18px;height:18px;flex:none}
+.ogf .ogf-riza label{display:inline;font-weight:400;margin:0}
+.ogf button{margin-top:14px;background:var(--okra);color:var(--murekkep);font:800 1.0625rem/1.25 var(--baslik);border:0;border-radius:12px;padding:14px 22px;cursor:pointer}
+.ogf button:disabled{opacity:.6;cursor:wait}
+.ogf .ogf-bal{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.ogf-durum{min-height:1.5em;font-weight:600}.ogf-durum.ok{color:#1E6B34}.ogf-durum.hata{color:var(--bordo)}
 @media(max-width:520px){table.sev th{white-space:normal}.hero img{width:150px}}
 
 </style>
@@ -121,9 +134,9 @@ main>ul:not(.liste){padding-left:1.2em}
 <li><a href="/en/read/jekyll-hyde/"><img src="/oku/img/jekyll-hyde/kapak.webp" width="512" height="640" alt="Strange Case of Dr Jekyll and Mr Hyde – Robert Louis Stevenson" loading="lazy"><div class="b"><strong>Strange Case of Dr Jekyll and Mr Hyde</strong><span>Robert Louis Stevenson</span></div></a></li>
 <li><a href="/en/read/kurk-mantolu-madonna/"><span class="yer" aria-hidden="true">Madonna in a Fur Coat</span><div class="b"><strong>Madonna in a Fur Coat</strong><span lang="tr">Kürk Mantolu Madonna</span><br><span>Sabahattin Ali</span></div></a></li>
 </ul>
-<a class="cta" href="https://livrino.app/indir">Get Livrino on Google Play<small>Free · first 2 episodes of every book open · Google Play</small></a>
+<a class="cta" href="https://play.google.com/store/apps/details?id=com.livrino.app&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dorganik%26utm_content%3Dkitap">Get Livrino on Google Play<small>Free · first 2 episodes of every book open · Google Play</small></a>
 </main>
 <footer><div class="kap"><a href="/en/read/">Books</a><a href="/en/help/">Help</a><a href="/gizlilik">Privacy</a><a href="/gizlilik#delete">Deleting your data</a><a href="/kosullar">Terms</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
-<script>(function(){if(!/Android/i.test(navigator.userAgent))return;var u='intent://details?id=com.livrino.app#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url='+encodeURIComponent('https://play.google.com/store/apps/details?id=com.livrino.app')+';end';document.querySelectorAll('a.cta,a.rozet').forEach(function(a){a.href=u;});})();</script>
+<script>(function(){if(!/Android/i.test(navigator.userAgent))return;document.querySelectorAll('a.cta,a.rozet').forEach(function(a){var h=a.href,i=h.indexOf('&referrer=');a.href='intent://details?id=com.livrino.app'+(i<0?'':h.slice(i))+'#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url='+encodeURIComponent(h)+';end';});})();</script>
 </body>
 </html>
