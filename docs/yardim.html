@@ -49,6 +49,24 @@ nav.dil{font:600 .9375rem/1 var(--baslik)}
 nav.dil a{color:var(--balon);opacity:.8;text-decoration:none;display:inline-block;padding:10px 7px}
 nav.dil a:hover{opacity:1;text-decoration:underline}
 nav.dil a[aria-current]{opacity:1;box-shadow:inset 0 -2px 0 var(--okra)}
+header.top{flex-wrap:wrap}.ust-sag{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:0 10px}
+a.ogr{color:var(--balon);font:700 .9375rem/1 var(--baslik);text-decoration:none;display:inline-block;padding:10px 8px;
+border:1.5px solid rgba(255,252,246,.45);border-radius:999px}
+a.ogr:hover{border-color:var(--okra);text-decoration:underline}a.ogr[aria-current]{border-color:var(--okra)}
+html{scroll-behavior:smooth}h2[id]{scroll-margin-top:16px}
+nav.ic ol{list-style:none;margin:0;padding:0}
+nav.ic a{display:block;padding:6px 0 6px 12px;border-left:2px solid var(--cizgi);color:var(--murekkep);text-decoration:none;
+font:500 .9375rem/1.35 var(--baslik)}
+nav.ic a:hover{color:var(--bordo);text-decoration:underline}
+nav.ic a[aria-current]{border-left-color:var(--bordo);color:var(--bordo);font-weight:700}
+.ic-b{font:700 .8125rem/1.3 var(--baslik);letter-spacing:.06em;text-transform:uppercase;color:var(--soluk);margin:0 0 8px}
+.ic-yan{display:none}
+nav.ic-dar details{border:1px solid var(--cizgi);border-radius:8px;background:var(--balon);padding:0 14px;margin:0 0 24px}
+nav.ic-dar summary{font:700 1rem/1.3 var(--baslik);padding:12px 30px 12px 0}
+nav.ic-dar ol{padding:0 0 12px}
+@media (min-width:1100px){.ic-dar,.ic-dar-kap{display:none}
+.ic-yan{display:block;position:absolute;top:36px;bottom:64px;left:20px;width:240px}
+.ic-yan .ic-ic{position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto;padding-right:6px}}
 footer{background:var(--bordo-koyu);color:#E6CFCB;font:400 .9375rem/1.6 var(--baslik)}
 footer .kap{max-width:1160px;margin:0 auto;padding:22px 20px 28px;display:flex;flex-wrap:wrap;gap:6px 20px}
 footer a{color:var(--balon)}footer .ph{max-width:1160px;margin:0 auto;padding:0 20px 26px}footer .ph img{display:block}
@@ -80,6 +98,7 @@ ul.liste .b span[lang]{color:var(--murekkep)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 main{max-width:800px;margin:0 auto;padding:36px 20px 64px}
+@media (min-width:1100px){main.ic-var{position:relative;max-width:1100px;padding-left:300px}}
 main p,main li{max-width:66ch}
 h1{font-size:clamp(2rem,1.4rem + 2.6vw,3rem);margin:.1em 0 .4em}
 h1 small{display:block;font:italic 400 1.25rem/1.4 var(--govde);letter-spacing:0;color:var(--soluk);margin-top:8px}
@@ -120,10 +139,12 @@ main>ul:not(.liste){padding-left:1.2em}
 </head>
 <body>
 <a class="atla" href="#icerik">İçeriğe geç</a>
-<header class="top"><a class="logo" href="/">Livr<i>ino</i></a><nav class="dil" aria-label="Dil"><a href="/yardim" hreflang="tr" lang="tr" aria-current="page">TR</a><a href="/en/help/" hreflang="en" lang="en">EN</a><a href="/de/hilfe/" hreflang="de" lang="de">DE</a><a href="/es/ayuda/" hreflang="es" lang="es">ES</a></nav></header>
-<main id="icerik">
+<header class="top"><a class="logo" href="/">Livr<i>ino</i></a><div class="ust-sag"><a class="ogr" href="/rehber/ogretmenler-icin-livrino/">Öğretmenler</a><nav class="dil" aria-label="Dil"><a href="/yardim" hreflang="tr" lang="tr" aria-current="page">TR</a><a href="/en/help/" hreflang="en" lang="en">EN</a><a href="/de/hilfe/" hreflang="de" lang="de">DE</a><a href="/es/ayuda/" hreflang="es" lang="es">ES</a></nav></div></header>
+<main id="icerik" class="ic-var">
 <h1>Yardım ve SSS</h1>
-<h2>Okuma</h2>
+<nav class="ic ic-yan" aria-label="İçindekiler"><div class="ic-ic"><p class="ic-b">İçindekiler</p><ol><li><a href="#okuma">Okuma</a></li><li><a href="#bolumler">Bölümler</a></li><li><a href="#plus-ve-satin-alma">Plus ve satın alma</a></li><li><a href="#indirme-ve-depolama">İndirme ve depolama</a></li><li><a href="#sorun-bildirme-iletisim-ve-gizlilik">Sorun bildirme, iletişim ve gizlilik</a></li></ol></div></nav>
+<nav class="ic ic-dar" aria-label="İçindekiler"><details><summary>İçindekiler</summary><ol><li><a href="#okuma">Okuma</a></li><li><a href="#bolumler">Bölümler</a></li><li><a href="#plus-ve-satin-alma">Plus ve satın alma</a></li><li><a href="#indirme-ve-depolama">İndirme ve depolama</a></li><li><a href="#sorun-bildirme-iletisim-ve-gizlilik">Sorun bildirme, iletişim ve gizlilik</a></li></ol></details></nav>
+<h2 id="okuma">Okuma</h2>
 <details><summary>Tam, B1 ve A2 ne demek?</summary><p>Tam, kitabın tam metnidir: yazarın kendi cümleleri ya da bizim tam çevirimiz. B1 ve A2 aynı sahnelerin dil öğrenenler için sadeleştirilmiş hâlidir; A2 en kolayıdır. Okurken dili ve seviyeyi üstteki seçicilerden istediğin an değiştirebilirsin.</p></details>
 <details><summary>Hangi dillerde okuyabilirim?</summary><p>Kitaplar Türkçe, İngilizce, Almanca ve İspanyolca okunabilir. Her kitabın hangi dilde hangi seviyeleri olduğu kitap sayfasında yazar.</p></details>
 <details><summary>İkili metin (+TR) nedir?</summary><p>Alıştığın dilin cümlesini balonun altında küçük yazıyla gösterir. Öğrendiğin dilde okurken takılırsan anlamı hemen görürsün.</p></details>
@@ -131,12 +152,12 @@ main>ul:not(.liste){padding-left:1.2em}
 <details><summary>Sözlük nerede?</summary><p>Kitabı özgün dilinden başka bir dilde okurken, karenin altında o karedeki zor kelimeler çip olarak çıkar. Çipe dokununca anlamı görünür ve kelime seslendirilir. Sözlük Plus özelliğidir.</p></details>
 <details><summary>ℹ işaretli notlar ne?</summary><p>Kültür notlarıdır: metindeki tarihî ya da kültürel göndermelerin (örneğin "Damon ile Pythias", "Scotland Yard") kısa açıklaması. Her dilde ve ücretsizdir.</p></details>
 <details><summary>Uygulamanın dilini nasıl değiştiririm?</summary><p>Kitap rafının üstündeki dil düğmelerinden. Düğmelerin ve menülerin dili, okuduğun kitabın dilinden bağımsızdır.</p></details>
-<h2>Bölümler</h2>
+<h2 id="bolumler">Bölümler</h2>
 <details><summary>Hangi bölümler ücretsiz?</summary><p>Her kitabın ilk 2 bölümü tüm dillerde, tüm seviyelerde ve sesiyle açıktır.</p></details>
 <details><summary>Sonraki bölümleri ücretsiz okuyabilir miyim?</summary><p>Evet. Her kitapta 24 saatte bir sonraki bölümü ücretsiz açabilirsin. Bu bölümler sırayla açılır ve Tam metinle okunur; B1/A2, ses ve sözlük Plus'tadır. Bir sonraki ücretsiz bölüm hazır olunca istersen bildirim göndeririz.</p></details>
 <details><summary>&quot;Yeni&quot; ve &quot;Plus&quot; rozetli kitaplar neden kilitli?</summary><p>Yeni eklenen kitaplar ilk 7 gün yalnız Plus üyelerine açıktır. 7 gün sonra herkes için yukarıdaki kurallar geçerli olur.</p></details>
 <details><summary>🔒 işaretli bölüme dokununca ne olur?</summary><p>Plus ve kitap satın alma seçeneklerini gösteren ekran açılır. Bağlayıcı bir şey yapmadan kapatabilirsin.</p></details>
-<h2>Plus ve satın alma</h2>
+<h2 id="plus-ve-satin-alma">Plus ve satın alma</h2>
 <details><summary>Livrino Plus neler açar?</summary><p>Tüm kitapların tüm bölümlerini, B1 ve A2 seviyelerini, sesli okumayı, sözlüğü ve yeni kitaplara ilk 7 gün erişimi.</p></details>
 <details><summary>Hangi seçenekler var?</summary><ul><li>Aylık Plus</li><li>Yıllık Plus: 14 gün ücretsiz denemeyle başlar</li><li>Tek kitap: o kitabın tüm bölümleri ve özellikleri, süresiz</li></ul><p>Fiyatlar satın alma ekranında kendi para biriminle görünür. Ödeme Google Play üzerinden yapılır.</p></details>
 <details><summary>Deneme bitince ne olur?</summary><p>Yıllık plan otomatik başlar ve ücret Google Play hesabından alınır. Deneme bitmeden ve her yıllık yenilemeden 2 gün önce sana hatırlatma göndeririz; istemezsen o tarihe kadar iptal edebilirsin.</p></details>
@@ -144,20 +165,29 @@ main>ul:not(.liste){padding-left:1.2em}
 <details><summary>Telefon değiştirdim ya da uygulamayı yeniden kurdum; satın aldıklarım nerede?</summary><p>Aynı Google hesabıyla açtığında hakların kendiliğinden gelir. Gelmezse satın alma ekranındaki "Satın alımları geri yükle" düğmesine dokun.</p></details>
 <details><summary>Google ile giriş yapmam gerekiyor mu?</summary><p>Hayır, giriş isteğe bağlıdır; girişsiz her şey aynen çalışır. Ayarlar › Hesap › "Google ile giriş yap" dersen Plus ve satın aldığın kitaplar, aynı Google hesabıyla giriş yaptığın bütün cihazlarda (ör. telefon ve tablet) açılır. Hesabından yalnız satın alımları bağlamak için gereken kimlik kullanılır. Aynı yerden çıkış yapabilir, hesabını silebilir ya da "Satın alımları geri yükle" düğmesine dokunabilirsin.</p></details>
 <details><summary>İade alabilir miyim?</summary><p>İade talepleri Google Play kurallarına göre Google üzerinden yapılır. Sorun yaşarsan destek@livrino.app adresine yaz, yardımcı olalım.</p></details>
-<h2>İndirme ve depolama</h2>
+<h2 id="indirme-ve-depolama">İndirme ve depolama</h2>
 <details><summary>İnternet olmadan okuyabilir miyim?</summary><p>Evet. İndirdiğin bölümler telefonda durur ve internetsiz açılır. İlk kitabın ilk bölümü uygulamayla birlikte gelir.</p></details>
 <details><summary>Bölümü ve sesleri nasıl indiririm?</summary><p>Kitap sayfasında İndir'e dokun. Sesler dile göre ayrı paketlerdir; "⋯ İndirme ve ses" menüsünden yalnız istediğin dilin seslerini indirebilirsin.</p></details>
 <details><summary>Yer açmak istiyorum.</summary><p>Aynı menüden bir dilin seslerini ya da bütün kitabı silebilirsin. Sonra istersen yeniden indirirsin; ilerlemen ve satın aldıkların kaybolmaz.</p></details>
 <details><summary>Kitaplar güncellenir mi?</summary><p>Evet. Bir bölümü düzelttiğimizde (görsel, çeviri, ses) uygulama açılışta yeni sürümü kendisi indirir. Rafı aşağı çekerek elle de yenileyebilirsin.</p></details>
 <details><summary>Yeni kitap çıkınca haber verir misiniz?</summary><p>Evet, istersen. Bildirimlere izin verdiğinde rafa yeni bir kitap geldiğini arayüz dilinde haber veririz. Bunun için cihazına rastgele bir bildirim kimliği atanır; adın, e-postan ya da satın alımların bu kimlikte yer almaz. Ayarlar'dan ya da telefonunun bildirim ayarlarından istediğin zaman kapatabilirsin.</p></details>
-<h2>Sorun bildirme, iletişim ve gizlilik</h2>
+<h2 id="sorun-bildirme-iletisim-ve-gizlilik">Sorun bildirme, iletişim ve gizlilik</h2>
 <details><summary>Bir karede hata gördüm.</summary><p>Karenin altındaki ⚑ düğmesine dokun, ne olduğunu seç, istersen kısa bir not ekle. Bildirimler bize doğrudan gelir ve düzeltmeler sonraki güncellemelerde uygulamaya yansır. İnternet yoksa bildirim, bağlantı gelince gönderilir.</p></details>
 <details><summary>Size nasıl ulaşırım?</summary><p><a href="mailto:destek@livrino.app">destek@livrino.app</a> adresine yaz. Genellikle 2 iş günü içinde cevap veririz.</p></details>
 <details><summary>Hangi bilgilerimi topluyorsunuz?</summary><p>Hesap açman gerekmez. Satın alma kayıtları için anonim bir cihaz kimliği kullanılır. Google ile giriş yaparsan (isteğe bağlı) Google hesap kimliğin ve e-postan yalnız satın alımlarını hesabına bağlamak için Firebase Authentication'da tutulur. Yeni kitap bildirimini açtıysan cihazına yalnız bu bildirimi iletmek için rastgele bir bildirim kimliği atanır. Sorun bildirimlerinde kare, dil, seviye ve ekran genişliği gönderilir; adın ya da e-postan gönderilmez. Ayrıntılar ve verilerini sildirme yolu: <a href="https://livrino.app/gizlilik">livrino.app/gizlilik</a>.</p></details>
 <p>Sorunun burada yoksa bize yaz: <a href="mailto:destek@livrino.app">destek@livrino.app</a></p>
 <a class="cta" href="https://play.google.com/store/apps/details?id=com.livrino.app&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dorganik%26utm_content%3Dana">Livrino&#x27;yu Google Play&#x27;den indir<small>Ücretsiz · ilk 2 bölüm her kitapta açık · Google Play</small></a>
 </main>
-<footer><div class="kap"><a href="/oku/">Kitaplar</a><a href="/yardim">Yardım</a><a href="/gizlilik">Gizlilik</a><a href="/gizlilik#silme">Verilerinin silinmesi</a><a href="/kosullar">Koşullar</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
+<footer><div class="kap"><a href="/oku/">Kitaplar</a><a href="/yardim">Yardım</a><a href="/rehber/ogretmenler-icin-livrino/">Öğretmenler</a><a href="/gizlilik">Gizlilik</a><a href="/gizlilik#silme">Verilerinin silinmesi</a><a href="/kosullar">Koşullar</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
 <script>(function(){if(!/Android/i.test(navigator.userAgent))return;document.querySelectorAll('a.cta,a.rozet').forEach(function(a){var h=a.href,i=h.indexOf('&referrer=');a.href='intent://details?id=com.livrino.app'+(i<0?'':h.slice(i))+'#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url='+encodeURIComponent(h)+';end';});})();</script>
+<script>
+(function(){var n=document.querySelector('nav.ic-yan');if(!n||!('IntersectionObserver' in window))return;
+var a=n.querySelectorAll('a[href^="#"]'),m={},g=[];
+for(var i=0;i<a.length;i++){var h=document.getElementById(decodeURIComponent(a[i].getAttribute('href').slice(1)));if(h){m[h.id]=a[i];g.push(h);}}
+if(!g.length)return;
+function s(){var c=g[0];for(var i=0;i<g.length;i++){if(g[i].getBoundingClientRect().top<window.innerHeight*0.3)c=g[i];}
+for(var j=0;j<a.length;j++)a[j].removeAttribute('aria-current');if(m[c.id])m[c.id].setAttribute('aria-current','location');}
+var o=new IntersectionObserver(s,{rootMargin:'0px 0px -70% 0px'});for(var k=0;k<g.length;k++)o.observe(g[k]);})();
+</script>
 </body>
 </html>
