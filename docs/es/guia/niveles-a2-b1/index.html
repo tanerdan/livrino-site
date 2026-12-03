@@ -51,6 +51,24 @@ nav.dil{font:600 .9375rem/1 var(--baslik)}
 nav.dil a{color:var(--balon);opacity:.8;text-decoration:none;display:inline-block;padding:10px 7px}
 nav.dil a:hover{opacity:1;text-decoration:underline}
 nav.dil a[aria-current]{opacity:1;box-shadow:inset 0 -2px 0 var(--okra)}
+header.top{flex-wrap:wrap}.ust-sag{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end;gap:0 10px}
+a.ogr{color:var(--balon);font:700 .9375rem/1 var(--baslik);text-decoration:none;display:inline-block;padding:10px 8px;
+border:1.5px solid rgba(255,252,246,.45);border-radius:999px}
+a.ogr:hover{border-color:var(--okra);text-decoration:underline}a.ogr[aria-current]{border-color:var(--okra)}
+html{scroll-behavior:smooth}h2[id]{scroll-margin-top:16px}
+nav.ic ol{list-style:none;margin:0;padding:0}
+nav.ic a{display:block;padding:6px 0 6px 12px;border-left:2px solid var(--cizgi);color:var(--murekkep);text-decoration:none;
+font:500 .9375rem/1.35 var(--baslik)}
+nav.ic a:hover{color:var(--bordo);text-decoration:underline}
+nav.ic a[aria-current]{border-left-color:var(--bordo);color:var(--bordo);font-weight:700}
+.ic-b{font:700 .8125rem/1.3 var(--baslik);letter-spacing:.06em;text-transform:uppercase;color:var(--soluk);margin:0 0 8px}
+.ic-yan{display:none}
+nav.ic-dar details{border:1px solid var(--cizgi);border-radius:8px;background:var(--balon);padding:0 14px;margin:0 0 24px}
+nav.ic-dar summary{font:700 1rem/1.3 var(--baslik);padding:12px 30px 12px 0}
+nav.ic-dar ol{padding:0 0 12px}
+@media (min-width:1100px){.ic-dar,.ic-dar-kap{display:none}
+.ic-yan{display:block;position:absolute;top:36px;bottom:64px;left:20px;width:240px}
+.ic-yan .ic-ic{position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto;padding-right:6px}}
 footer{background:var(--bordo-koyu);color:#E6CFCB;font:400 .9375rem/1.6 var(--baslik)}
 footer .kap{max-width:1160px;margin:0 auto;padding:22px 20px 28px;display:flex;flex-wrap:wrap;gap:6px 20px}
 footer a{color:var(--balon)}footer .ph{max-width:1160px;margin:0 auto;padding:0 20px 26px}footer .ph img{display:block}
@@ -82,6 +100,7 @@ ul.liste .b span[lang]{color:var(--murekkep)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 main{max-width:800px;margin:0 auto;padding:36px 20px 64px}
+@media (min-width:1100px){main.ic-var{position:relative;max-width:1100px;padding-left:300px}}
 main p,main li{max-width:66ch}
 h1{font-size:clamp(2rem,1.4rem + 2.6vw,3rem);margin:.1em 0 .4em}
 h1 small{display:block;font:italic 400 1.25rem/1.4 var(--govde);letter-spacing:0;color:var(--soluk);margin-top:8px}
@@ -122,28 +141,30 @@ main>ul:not(.liste){padding-left:1.2em}
 </head>
 <body>
 <a class="atla" href="#icerik">Ir al contenido</a>
-<header class="top"><a class="logo" href="/es/">Livr<i>ino</i></a><nav class="dil" aria-label="Idioma"><a href="/rehber/a2-b1-seviyeleri/" hreflang="tr" lang="tr">TR</a><a href="/en/guide/cefr-levels-a2-b1/" hreflang="en" lang="en">EN</a><a href="/de/ratgeber/sprachniveau-a2-b1/" hreflang="de" lang="de">DE</a><a href="/es/guia/niveles-a2-b1/" hreflang="es" lang="es" aria-current="page">ES</a></nav></header>
-<main id="icerik">
+<header class="top"><a class="logo" href="/es/">Livr<i>ino</i></a><div class="ust-sag"><a class="ogr" href="/es/guia/livrino-para-profesores/">Docentes</a><nav class="dil" aria-label="Idioma"><a href="/rehber/a2-b1-seviyeleri/" hreflang="tr" lang="tr">TR</a><a href="/en/guide/cefr-levels-a2-b1/" hreflang="en" lang="en">EN</a><a href="/de/ratgeber/sprachniveau-a2-b1/" hreflang="de" lang="de">DE</a><a href="/es/guia/niveles-a2-b1/" hreflang="es" lang="es" aria-current="page">ES</a></nav></div></header>
+<main id="icerik" class="ic-var">
 <h1>¿Qué significan A2 y B1? Descubre tu nivel y empieza con el libro adecuado</h1>
+<nav class="ic ic-yan" aria-label="Contenido"><div class="ic-ic"><p class="ic-b">Contenido</p><ol><li><a href="#seis-escalones-de-a1-a-c2">Seis escalones de A1 a C2</a></li><li><a href="#como-es-leer-en-a2">Cómo es leer en A2</a></li><li><a href="#que-cambia-en-b1">Qué cambia en B1</a></li><li><a href="#como-saber-tu-nivel">Cómo saber tu nivel</a></li><li><a href="#por-que-importa-el-nivel">Por qué importa el nivel</a></li><li><a href="#ejemplo-una-frase-tres-niveles">Ejemplo: una frase, tres niveles</a></li><li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li><li><a href="#paginas-relacionadas">Páginas relacionadas</a></li></ol></div></nav>
+<nav class="ic ic-dar" aria-label="Contenido"><details><summary>Contenido</summary><ol><li><a href="#seis-escalones-de-a1-a-c2">Seis escalones de A1 a C2</a></li><li><a href="#como-es-leer-en-a2">Cómo es leer en A2</a></li><li><a href="#que-cambia-en-b1">Qué cambia en B1</a></li><li><a href="#como-saber-tu-nivel">Cómo saber tu nivel</a></li><li><a href="#por-que-importa-el-nivel">Por qué importa el nivel</a></li><li><a href="#ejemplo-una-frase-tres-niveles">Ejemplo: una frase, tres niveles</a></li><li><a href="#preguntas-frecuentes">Preguntas frecuentes</a></li><li><a href="#paginas-relacionadas">Páginas relacionadas</a></li></ol></details></nav>
 <p class="ust">Respuesta breve</p>
 <p>A2 y B1 son niveles del Marco Común Europeo de Referencia (MCER). En A2 lees textos breves y cotidianos; en B1 entiendes las ideas principales de textos más largos sobre temas conocidos y puedes contarlos con tus palabras. La forma más rápida de saber tu nivel de lectura es leer la misma página en los dos niveles y ver en cuál te sientes cómodo.</p>
-<h2>Seis escalones de A1 a C2</h2>
+<h2 id="seis-escalones-de-a1-a-c2">Seis escalones de A1 a C2</h2>
 <p>El marco, elaborado por el Consejo de Europa, describe la competencia en un idioma en tres grandes bloques y seis escalones. A1 y A2 corresponden al usuario básico: te presentas, haces compras y entiendes mensajes cortos. B1 y B2 son el usuario independiente: te arreglas sin ayuda en ámbitos conocidos como el trabajo, los estudios o los viajes, y sigues textos más largos. C1 y C2 son el usuario competente: entiendes con detalle textos complejos y abstractos. No es un examen, sino un lenguaje común; por eso escuelas, cursos y certificados ponen nombre a sus niveles con él.</p>
-<h2>Cómo es leer en A2</h2>
+<h2 id="como-es-leer-en-a2">Cómo es leer en A2</h2>
 <p>Quien lee en A2 entiende textos breves escritos con palabras frecuentes: un aviso, un mensaje, una historia sencilla. Las frases cortas y los hechos contados en orden resultan cómodos; las subordinadas largas, las expresiones idiomáticas y las palabras antiguas frenan la lectura. Por eso los textos A2 de Livrino usan frases cortas, vocabulario cotidiano y un orden claro. La línea principal de la historia se mantiene y parte del detalle queda en el dibujo.</p>
-<h2>Qué cambia en B1</h2>
+<h2 id="que-cambia-en-b1">Qué cambia en B1</h2>
 <p>En B1 no solo sigues lo que pasa, sino también por qué pasa. Las frases se alargan con conectores, aparecen distintos tiempos del pasado y entran en el texto los sentimientos y pensamientos de los personajes. Los textos B1 de Livrino conservan los detalles: simplifican la frase del autor sin recortar su sentido. El texto completo son las palabras del propio autor, para lectores de B2 en adelante o como siguiente meta después de B1.</p>
-<h2>Cómo saber tu nivel</h2>
+<h2 id="como-saber-tu-nivel">Cómo saber tu nivel</h2>
 <ol class="adim">
 <li><b>Parte de un resultado de examen si lo tienes.</b> Tu lectura puede ir algo por delante o por detrás de tu nivel general.</li>
 <li><b>Lee el primer episodio en B1.</b> Pararte unas cuantas veces por página para adivinar es normal. Si te atascas en casi todos los bocadillos, pasa a A2.</li>
 <li><b>Sube si A2 te resulta facilísimo.</b> Si no te detienes nunca, B1 te hará avanzar más.</li>
 <li><b>Elige por escena, no por libro.</b> Leer una escena difícil en A2 y una fácil en B1 está perfectamente bien.</li>
 </ol>
-<h2>Por qué importa el nivel</h2>
+<h2 id="por-que-importa-el-nivel">Por qué importa el nivel</h2>
 <p>Leer enseña de verdad cuando entiendes la mayor parte de la página. Si buscas en el diccionario en cada línea, la lectura se convierte en un ejercicio de traducción y acabas dejándola. Cuando el texto está un poco por encima de tu nivel, el contexto explica la palabra desconocida y empiezas a fijarte en estructuras nuevas sin proponértelo. El nivel adecuado hace que leer sea a la vez agradable y útil.</p>
 <p>En Livrino puedes leer cada bocadillo en texto completo, B1 o A2 y cambiar de nivel mientras lees. Para ver libros por nivel, consulta <a href="/es/nivel/a2-ingles/">Lecturas en inglés de nivel A2</a>, <a href="/es/nivel/b1-ingles/">Lecturas en inglés de nivel B1</a> o <a href="/es/nivel/a2-aleman/">Lecturas en alemán de nivel A2</a>.</p>
-<h2>Ejemplo: una frase, tres niveles</h2>
+<h2 id="ejemplo-una-frase-tres-niveles">Ejemplo: una frase, tres niveles</h2>
 <p>El mismo bocadillo del primer episodio de <a href="/es/leer/belye-nochi/">Noches blancas</a> (Fyodor Dostoyevsky), en cada nivel de inglés:</p>
 <table class="sev">
 <tr><th>inglés · Texto completo</th><td lang="en">For eight years now I have been living in Petersburg, and I have hardly managed to make a single acquaintance.</td></tr>
@@ -151,14 +172,14 @@ main>ul:not(.liste){padding-left:1.2em}
 <tr><th>inglés · A2</th><td lang="en">I lived in Petersburg for eight years, and I had almost no friends.</td></tr>
 </table>
 <p>La versión B1 mantiene la idea de «apenas un solo conocido», pero acorta la construcción («have been living», «managed to make»). La versión A2 la reduce a dos frases muy simples y cambia «acquaintance», una palabra poco frecuente, por «friends». Se pierde un matiz, pero cualquier lector de A2 entiende la soledad del narrador.</p>
-<h2>Preguntas frecuentes</h2>
+<h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
 <h3>¿Qué diferencia hay entre A2 y B1?</h3>
 <p>En A2 sigues la línea principal de una historia contada con frases cortas y palabras cotidianas. En B1 también sigues frases más largas unidas por conectores, varios tiempos del pasado y los pensamientos de los personajes. En la lectura, la diferencia está sobre todo en la longitud de las frases y la cantidad de detalle.</p>
 <h3>¿Se puede leer una novela en A2?</h3>
 <p>Una novela sin adaptar suele ser demasiado densa en A2. Con una versión adaptada a tu nivel, en cambio, puedes leer una novela corta de principio a fin; las imágenes y el audio te ayudan a deducir muchas palabras por el contexto.</p>
 <h3>¿Cómo sé mi nivel sin hacer un examen?</h3>
 <p>Lee un episodio en B1. Si te paras de vez en cuando para adivinar, estás en el nivel adecuado; si te atascas casi en todo, baja a A2; si no te paras nunca, prueba el texto completo. No sustituye a un examen, pero te dice por dónde empezar.</p>
-<h2>Páginas relacionadas</h2>
+<h2 id="paginas-relacionadas">Páginas relacionadas</h2>
 <ul>
 <li><a href="/es/nivel/a2-ingles/">Lecturas en inglés de nivel A2</a></li>
 <li><a href="/es/nivel/b1-ingles/">Lecturas en inglés de nivel B1</a></li>
@@ -172,7 +193,16 @@ main>ul:not(.liste){padding-left:1.2em}
 <p><a href="/es/guia/">Todas las guías</a> · <a href="/es/nivel/">Todas las páginas por nivel</a></p>
 <a class="cta" href="https://play.google.com/store/apps/details?id=com.livrino.app&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dorganik%26utm_content%3Drehber">Descarga Livrino en Google Play<small>Gratis · los 2 primeros episodios de cada libro abiertos · Google Play</small></a>
 </main>
-<footer><div class="kap"><a href="/es/leer/">Libros</a><a href="/es/ayuda/">Ayuda</a><a href="/gizlilik">Privacidad</a><a href="/gizlilik#eliminar">Eliminar tus datos</a><a href="/kosullar">Condiciones</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
+<footer><div class="kap"><a href="/es/leer/">Libros</a><a href="/es/ayuda/">Ayuda</a><a href="/es/guia/livrino-para-profesores/">Docentes</a><a href="/gizlilik">Privacidad</a><a href="/gizlilik#eliminar">Eliminar tus datos</a><a href="/kosullar">Condiciones</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
 <script>(function(){if(!/Android/i.test(navigator.userAgent))return;document.querySelectorAll('a.cta,a.rozet').forEach(function(a){var h=a.href,i=h.indexOf('&referrer=');a.href='intent://details?id=com.livrino.app'+(i<0?'':h.slice(i))+'#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url='+encodeURIComponent(h)+';end';});})();</script>
+<script>
+(function(){var n=document.querySelector('nav.ic-yan');if(!n||!('IntersectionObserver' in window))return;
+var a=n.querySelectorAll('a[href^="#"]'),m={},g=[];
+for(var i=0;i<a.length;i++){var h=document.getElementById(decodeURIComponent(a[i].getAttribute('href').slice(1)));if(h){m[h.id]=a[i];g.push(h);}}
+if(!g.length)return;
+function s(){var c=g[0];for(var i=0;i<g.length;i++){if(g[i].getBoundingClientRect().top<window.innerHeight*0.3)c=g[i];}
+for(var j=0;j<a.length;j++)a[j].removeAttribute('aria-current');if(m[c.id])m[c.id].setAttribute('aria-current','location');}
+var o=new IntersectionObserver(s,{rootMargin:'0px 0px -70% 0px'});for(var k=0;k<g.length;k++)o.observe(g[k]);})();
+</script>
 </body>
 </html>
