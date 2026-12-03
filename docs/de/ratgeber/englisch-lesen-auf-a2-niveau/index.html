@@ -64,7 +64,27 @@ nav.ic a[aria-current]{border-left-color:var(--bordo);color:var(--bordo);font-we
 nav.ic-dar details{border:1px solid var(--cizgi);border-radius:8px;background:var(--balon);padding:0 14px;margin:0 0 24px}
 nav.ic-dar summary{font:700 1rem/1.3 var(--baslik);padding:12px 30px 12px 0}
 nav.ic-dar ol{padding:0 0 12px}
-@media (min-width:1100px){.ic-dar,.ic-dar-kap{display:none}
+.ic-cubuk{position:fixed;top:0;left:0;right:0;z-index:20;height:44px;display:flex;align-items:center;gap:10px;
+padding:0 max(12px,env(safe-area-inset-right)) 0 max(12px,env(safe-area-inset-left));background:var(--balon);
+border-bottom:1px solid var(--cizgi);box-shadow:0 2px 12px -4px rgba(60,20,20,.35);transform:translateY(-110%);visibility:hidden;
+transition:transform .2s ease,visibility 0s linear .2s}
+.ic-cubuk.gor{transform:none;visibility:visible;transition:transform .2s ease}
+.ic-ac{flex:none;display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px;border:1.5px solid var(--bordo);
+border-radius:999px;background:transparent;color:var(--bordo);font:700 .9375rem/1 var(--baslik);cursor:pointer}
+.ic-ac[aria-expanded="true"]{background:var(--bordo);color:var(--balon)}
+.ic-simdi{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:500 .9375rem/1.2 var(--baslik);color:var(--soluk)}
+nav.ic-panel{position:absolute;top:44px;left:0;right:0;max-height:calc(100vh - 60px);overflow:auto;overscroll-behavior:contain;
+background:var(--balon);border-bottom:1px solid var(--cizgi);box-shadow:0 14px 24px -12px rgba(60,20,20,.45);padding:10px 20px 14px}
+nav.ic-panel a{padding:10px 0 10px 12px}
+.basa{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:19;width:44px;height:44px;
+border:0;border-radius:50%;background:var(--bordo);color:var(--balon);font:700 1.25rem/1 var(--baslik);cursor:pointer;
+box-shadow:0 0 0 2px rgba(255,252,246,.85),0 4px 14px -4px rgba(60,20,20,.55);opacity:0;transform:translateY(12px);visibility:hidden;
+transition:opacity .2s,transform .2s,visibility 0s linear .2s}
+.basa.gor{opacity:1;transform:none;visibility:visible;transition:opacity .2s,transform .2s}
+.ic-cubuk[hidden],.basa[hidden],nav.ic-panel[hidden]{display:none!important}
+.ic-cubuk :focus-visible,.basa:focus-visible{outline-color:var(--okra)}
+@media (max-width:1099.98px){h2[id]{scroll-margin-top:60px}}
+@media (min-width:1100px){.ic-dar,.ic-dar-kap,.ic-cubuk,.basa{display:none!important}
 .ic-yan{display:block;position:absolute;top:36px;bottom:64px;left:20px;width:240px}
 .ic-yan .ic-ic{position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto;padding-right:6px}}
 footer{background:var(--bordo-koyu);color:#E6CFCB;font:400 .9375rem/1.6 var(--baslik)}
@@ -144,6 +164,7 @@ main>ul:not(.liste){padding-left:1.2em}
 <h1>Englisch lesen auf A2-Niveau: Bücher und Tipps für den Einstieg</h1>
 <nav class="ic ic-yan" aria-label="Inhalt"><div class="ic-ic"><p class="ic-b">Inhalt</p><ol><li><a href="#welches-buch-passt-zu-a2">Welches Buch passt zu A2?</a></li><li><a href="#buecher-auf-englisch-a2">Bücher auf Englisch, A2</a></li><li><a href="#so-liest-du-am-besten">So liest du am besten</a></li><li><a href="#mit-livrino">Mit Livrino</a></li><li><a href="#beispiel-ein-satz-drei-niveaus">Beispiel: ein Satz, drei Niveaus</a></li><li><a href="#haeufige-fragen">Häufige Fragen</a></li><li><a href="#weiterlesen">Weiterlesen</a></li></ol></div></nav>
 <nav class="ic ic-dar" aria-label="Inhalt"><details><summary>Inhalt</summary><ol><li><a href="#welches-buch-passt-zu-a2">Welches Buch passt zu A2?</a></li><li><a href="#buecher-auf-englisch-a2">Bücher auf Englisch, A2</a></li><li><a href="#so-liest-du-am-besten">So liest du am besten</a></li><li><a href="#mit-livrino">Mit Livrino</a></li><li><a href="#beispiel-ein-satz-drei-niveaus">Beispiel: ein Satz, drei Niveaus</a></li><li><a href="#haeufige-fragen">Häufige Fragen</a></li><li><a href="#weiterlesen">Weiterlesen</a></li></ol></details></nav>
+<div class="ic-cubuk" hidden><button type="button" class="ic-ac" aria-expanded="false" aria-controls="ic-panel"><span aria-hidden="true">☰</span> Inhalt</button><span class="ic-simdi"></span><nav id="ic-panel" class="ic ic-panel" aria-label="Inhalt" hidden><ol><li><a href="#welches-buch-passt-zu-a2">Welches Buch passt zu A2?</a></li><li><a href="#buecher-auf-englisch-a2">Bücher auf Englisch, A2</a></li><li><a href="#so-liest-du-am-besten">So liest du am besten</a></li><li><a href="#mit-livrino">Mit Livrino</a></li><li><a href="#beispiel-ein-satz-drei-niveaus">Beispiel: ein Satz, drei Niveaus</a></li><li><a href="#haeufige-fragen">Häufige Fragen</a></li><li><a href="#weiterlesen">Weiterlesen</a></li></ol></nav></div><button type="button" class="basa" aria-label="Nach oben" title="Nach oben" hidden><span aria-hidden="true">↑</span></button>
 <p class="ust">Kurz gesagt</p>
 <p>Um auf A2 Englisch zu lesen, wählst du ein kurzes, ans Niveau angepasstes Buch mit vielen Dialogen, etwa Oscar Wildes Das Gespenst von Canterville, und liest es mit Audio. Weil die englische Schreibung den Klang oft nicht verrät, ist Mitlesen beim Hören auf diesem Niveau besonders wichtig. Eine kurze Folge pro Tag genügt, um dranzubleiben.</p>
 <p>Auf A2 verstehst du im Englischen einfache Sätze und kommst im Alltag zurecht. Ein Buch hilft jetzt, Wörter und Strukturen zu festigen. Die Hürde im Englischen ist eine andere als im Deutschen: Die Schreibung verrät kaum, wie ein Wort klingt. Deshalb zählen die Buchauswahl und ein Hörtext zum Mitlesen.</p>
@@ -208,13 +229,41 @@ main>ul:not(.liste){padding-left:1.2em}
 <footer><div class="kap"><a href="/de/lesen/">Bücher</a><a href="/de/hilfe/">Hilfe</a><a href="/de/ratgeber/livrino-fuer-lehrkraefte/">Lehrkräfte</a><a href="/gizlilik">Datenschutz</a><a href="/gizlilik#loeschen">Daten löschen lassen</a><a href="/kosullar">Bedingungen</a><a href="mailto:destek@livrino.app">destek@livrino.app</a></div><div class="ph"><a href="https://www.producthunt.com/products/livrino?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-livrino" target="_blank" rel="noopener"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1331828&amp;theme=dark" alt="Livrino - Product Hunt" width="250" height="54" loading="lazy"></a></div></footer>
 <script>(function(){if(!/Android/i.test(navigator.userAgent))return;document.querySelectorAll('a.cta,a.rozet').forEach(function(a){var h=a.href,i=h.indexOf('&referrer=');a.href='intent://details?id=com.livrino.app'+(i<0?'':h.slice(i))+'#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url='+encodeURIComponent(h)+';end';});})();</script>
 <script>
-(function(){var n=document.querySelector('nav.ic-yan');if(!n||!('IntersectionObserver' in window))return;
-var a=n.querySelectorAll('a[href^="#"]'),m={},g=[];
-for(var i=0;i<a.length;i++){var h=document.getElementById(decodeURIComponent(a[i].getAttribute('href').slice(1)));if(h){m[h.id]=a[i];g.push(h);}}
-if(!g.length)return;
-function s(){var c=g[0];for(var i=0;i<g.length;i++){if(g[i].getBoundingClientRect().top<window.innerHeight*0.3)c=g[i];}
-for(var j=0;j<a.length;j++)a[j].removeAttribute('aria-current');if(m[c.id])m[c.id].setAttribute('aria-current','location');}
-var o=new IntersectionObserver(s,{rootMargin:'0px 0px -70% 0px'});for(var k=0;k<g.length;k++)o.observe(g[k]);})();
+(function(){var IO='IntersectionObserver' in window,mq=window.matchMedia?matchMedia('(prefers-reduced-motion: reduce)'):null;
+function az(){return !!(mq&&mq.matches);}
+function hedef(a){return document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));}
+var n=document.querySelector('nav.ic-yan');
+if(n&&IO){var a=n.querySelectorAll('a[href^="#"]'),m={},g=[];
+for(var i=0;i<a.length;i++){var h=hedef(a[i]);if(h){m[h.id]=a[i];g.push(h);}}
+if(g.length){var s=function(){var c=g[0];for(var i=0;i<g.length;i++){if(g[i].getBoundingClientRect().top<window.innerHeight*0.3)c=g[i];}
+for(var j=0;j<a.length;j++)a[j].removeAttribute('aria-current');if(m[c.id])m[c.id].setAttribute('aria-current','location');};
+var o=new IntersectionObserver(s,{rootMargin:'0px 0px -70% 0px'});for(var k=0;k<g.length;k++)o.observe(g[k]);}}
+var bd=document.querySelector('button.basa');
+if(bd){bd.hidden=false;var t=0,bs=function(){t=0;bd.classList.toggle('gor',(window.pageYOffset||0)>window.innerHeight);};
+addEventListener('scroll',function(){if(!t)t=requestAnimationFrame(bs);},{passive:true});bs();
+bd.addEventListener('click',function(){window.scrollTo({top:0,behavior:az()?'auto':'smooth'});
+var h1=document.querySelector('main h1')||document.getElementById('icerik');
+if(h1){if(!h1.hasAttribute('tabindex'))h1.setAttribute('tabindex','-1');try{h1.focus({preventScroll:true});}catch(x){}}});}
+var cb=document.querySelector('.ic-cubuk'),kutu=document.querySelector('nav.ic-dar');
+if(!cb||!kutu||!IO)return;
+var ac=cb.querySelector('.ic-ac'),p=document.getElementById('ic-panel'),ad=cb.querySelector('.ic-simdi'),
+pl=p.querySelectorAll('a[href^="#"]'),hs=[];
+for(var i2=0;i2<pl.length;i2++){var h2=hedef(pl[i2]);if(h2)hs.push([h2,pl[i2]]);}
+cb.hidden=false;
+function acik(){return ac.getAttribute('aria-expanded')==='true';}
+function kapat(odak){if(!acik())return;ac.setAttribute('aria-expanded','false');p.hidden=true;if(odak)ac.focus();}
+function ac_(){ac.setAttribute('aria-expanded','true');p.hidden=false;var c=p.querySelector('a[aria-current]')||pl[0];if(c)c.focus();}
+ac.addEventListener('click',function(){if(acik())kapat(false);else ac_();});
+p.addEventListener('click',function(ev){if(ev.target.closest&&ev.target.closest('a'))kapat(false);});
+document.addEventListener('keydown',function(ev){if((ev.key==='Escape'||ev.key==='Esc')&&acik()){ev.preventDefault();kapat(true);}});
+document.addEventListener('pointerdown',function(ev){if(acik()&&!cb.contains(ev.target))kapat(false);});
+cb.addEventListener('focusout',function(ev){if(ev.relatedTarget&&!cb.contains(ev.relatedTarget))kapat(false);});
+new IntersectionObserver(function(en){var e=en[en.length-1],gor=!e.isIntersecting&&e.boundingClientRect.top<0;
+cb.classList.toggle('gor',gor);if(!gor){var f=cb.contains(document.activeElement);kapat(false);if(f)document.activeElement.blur();}}).observe(kutu);
+function sim(){var c=null;for(var i=0;i<hs.length;i++){if(hs[i][0].getBoundingClientRect().top<window.innerHeight*0.3)c=hs[i];}
+for(var j=0;j<pl.length;j++)pl[j].removeAttribute('aria-current');
+if(c){c[1].setAttribute('aria-current','location');ad.textContent=c[1].textContent;}else ad.textContent='';}
+var o2=new IntersectionObserver(sim,{rootMargin:'0px 0px -70% 0px'});for(var k2=0;k2<hs.length;k2++)o2.observe(hs[k2][0]);sim();})();
 </script>
 </body>
 </html>
