@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Harf Sudoku daveti</title>
+<meta name="robots" content="noindex">
+<style>
+body{margin:0;font:17px/1.5 system-ui,sans-serif;background:#ffc93c;color:#1e2a4a;display:grid;place-items:center;min-height:100vh;padding:20px;box-sizing:border-box}
+main{background:#fff;border-radius:24px;padding:28px;max-width:420px;width:100%;text-align:center;box-shadow:0 10px 30px #1e2a4a33}
+h1{font-size:28px;margin:0 0 8px}
+.kod{font:800 30px/1 ui-monospace,monospace;letter-spacing:.08em;background:#fff1c2;border-radius:12px;padding:14px;margin:16px 0}
+a.b,button{display:block;width:100%;box-sizing:border-box;border:0;border-radius:14px;padding:14px;font:700 18px system-ui;margin-top:10px;cursor:pointer;text-decoration:none}
+a.b{background:#2f6bff;color:#fff}button{background:#eef1f7;color:#1e2a4a}
+small{color:#69738e}
+</style>
+</head>
+<body>
+<main>
+  <h1>Harf Sudoku'ya davetlisin</h1>
+  <p>Arkadaşın seni kelime sudokusunda yarışmaya çağırıyor. Uygulamayı kur, açılışta arkadaş olarak eklenirsiniz.</p>
+  <div class="kod" id="kod">—</div>
+  <a class="b" id="play" href="https://play.google.com/store/apps/details?id=com.livrino.harfsudoku">Google Play'den indir</a>
+  <button id="kopya">Kodu kopyala</button>
+  <p><small>Uygulama zaten kuruluysa ve bu sayfa açıldıysa: uygulamada Sıralama → Arkadaşlar → kodu gir.</small></p>
+</main>
+<script>
+{
+  const k = (new URLSearchParams(location.search).get('k') || '').toUpperCase();
+  const gecerli = /^HS-[A-Z0-9]{6}$/.test(k);
+  document.getElementById('kod').textContent = gecerli ? k : 'Kod bulunamadı';
+  if (gecerli) {
+    // Play Install Referrer: kurulumdan sonra uygulama bu kodu okuyup arkadaşlığı otomatik kurar
+    const ref = encodeURIComponent(`utm_source=davet&utm_medium=link&davet=${k}`);
+    document.getElementById('play').href = `https://play.google.com/store/apps/details?id=com.livrino.harfsudoku&referrer=${ref}`;
+  }
+  document.getElementById('kopya').onclick = async e => {
+    try { await navigator.clipboard.writeText(k); e.target.textContent = 'Kopyalandı'; } catch { e.target.textContent = k; }
+  };
+}
+</script>
+</body>
+</html>
