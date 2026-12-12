@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.livrino.harfsudoku",
+      "sha256_cert_fingerprints": [
+        "04:2D:34:8C:A9:AA:1C:0B:85:C7:42:7E:8E:06:2C:28:24:2F:67:0B:7D:99:03:AA:51:9E:8D:6F:1B:B2:FF:4D",
+        "F0:9B:C4:92:4D:23:AC:D1:7E:D3:EF:B5:66:11:6D:D3:A8:38:C2:E7:11:FA:CD:09:7A:E5:56:82:78:D6:13:85",
+        "1F:36:70:85:F8:47:14:9D:F7:C8:6D:A6:9E:C1:69:72:74:06:16:F8:4B:26:C2:BF:71:C9:93:F0:20:96:D8:4D"
+      ]
+    }
+  }
+]
