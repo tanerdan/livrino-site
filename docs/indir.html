@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Livrino — Google Play'den indir</title>
-<meta name="description" content="Livrino'yu Google Play'den indir: dünya klasikleri çizgi roman olarak, kendi dil seviyende.">
+<title>Livrino — Google Play ve App Store'dan indir</title>
+<meta name="description" content="Livrino'yu Google Play'den ya da App Store'dan indir: dünya klasikleri çizgi roman olarak, kendi dil seviyende.">
 <link rel="canonical" href="https://livrino.app/indir">
 <meta name="robots" content="noindex">
 <meta name="robots" content="noindex">
@@ -26,6 +26,7 @@ small{display:block;margin-top:18px;color:#E6CFCB}
 <p>Klasikler çizgi roman olarak · 4 dil · sesli</p>
 <p>Classics as comics · 4 languages · audio</p>
 <a class="btn" id="git" href="https://play.google.com/store/apps/details?id=com.livrino.app">Google Play'de aç · Open in Google Play</a>
+<a class="btn" id="ios" href="https://apps.apple.com/app/id6851882098">App Store'da aç · Open in the App Store</a>
 <small>Açılmazsa düğmeye dokunun · If nothing happens, tap the button</small>
 <script>
 /* Taner 21.11: Instagram/TikTok içi tarayıcı play.google.com'u açamıyor → Android'de Play Store uygulamasını doğrudan aç.
@@ -39,6 +40,8 @@ small{display:block;margin-top:18px;color:#E6CFCB}
   var web='https://play.google.com/store/apps/details?id='+id+'&referrer='+encodeURIComponent(ref);
   var btn=document.getElementById('git');
   btn.href=web;
+  /* 27.12.2026: iPhone/iPad → App Store */
+  if(/iPhone|iPad|iPod/i.test(navigator.userAgent)){ btn.style.display='none'; location.replace('https://apps.apple.com/app/id6851882098'); return; }
   if(!/Android/i.test(navigator.userAgent)){ location.replace(web); return; }
   var intent='intent://details?id='+id+'&referrer='+encodeURIComponent(ref)+'#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url='+encodeURIComponent(web)+';end';
   btn.href=intent;
