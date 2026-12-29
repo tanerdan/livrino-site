@@ -8,34 +8,57 @@
 <style>
 body{margin:0;font:17px/1.5 system-ui,sans-serif;background:#ff7a5c;color:#16323a;display:grid;place-items:center;min-height:100vh;padding:20px;box-sizing:border-box}
 main{background:#fff;border-radius:24px;padding:28px;max-width:420px;width:100%;text-align:center;box-shadow:0 10px 30px #16323a33}
-h1{font-size:28px;margin:0 0 8px}
+h1{font-size:28px;margin:0 0 8px;line-height:1.2}
 .kod{font:800 30px/1 ui-monospace,monospace;letter-spacing:.08em;background:#d6f4f0;border-radius:12px;padding:14px;margin:16px 0}
 a.b,button{display:block;width:100%;box-sizing:border-box;border:0;border-radius:14px;padding:14px;font:700 18px system-ui;margin-top:10px;cursor:pointer;text-decoration:none}
 a.b{background:#0f7c78;color:#fff}button{background:#e2ecea;color:#16323a}
 small{color:#5b6e72}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
 <main>
-  <h1>Harf Sudoku'ya davetlisin</h1>
-  <p>Arkadaşın seni kelime sudokusunda yarışmaya çağırıyor. Uygulamayı kur, açılışta arkadaş olarak eklenirsiniz.</p>
+  <h1 id="bas">Harf Sudoku'ya davetlisin</h1>
+  <p><span id="giris">Arkadaşın seni kelime sudokusunda yarışmaya çağırıyor.</span> <span id="nasil">Uygulamayı kur, açılışta arkadaş olarak eklenirsiniz.</span></p>
   <div class="kod" id="kod">—</div>
+  <a class="b" id="ios" href="https://apps.apple.com/app/id6852091581" hidden>App Store'dan indir</a>
   <a class="b" id="play" href="https://play.google.com/store/apps/details?id=com.livrino.harfsudoku">Google Play'den indir</a>
   <button id="kopya">Kodu kopyala</button>
-  <p><small>Uygulama zaten kuruluysa ve bu sayfa açıldıysa: uygulamada Sıralama → Arkadaşlar → kodu gir.</small></p>
+  <p><small id="not">Uygulama zaten kuruluysa ve bu sayfa açıldıysa: uygulamada Sıralama → Arkadaşlar → kodu gir.</small></p>
 </main>
 <script>
 {
+  const $ = i => document.getElementById(i);
+  // Dil, uygulamayla aynı kural: tr/az/ku → Türkçe, es/ca/gl/eu → İspanyolca, diğerleri → İngilizce
+  const l = (navigator.language || 'tr').slice(0, 2).toLowerCase();
+  const dil = ['tr', 'az', 'ku'].includes(l) ? 'tr' : ['es', 'ca', 'gl', 'eu'].includes(l) ? 'es' : 'en';
+  const M = {
+    tr: {nasilIos: 'Uygulamayı kur, sonra Sıralama → Arkadaşlar bölümünde bu kodu gir.', yok: 'Kod bulunamadı', tamam: 'Kopyalandı'},
+    en: {title: 'Harf Sudoku invite', bas: "You're invited to Harf Sudoku", giris: 'A friend wants to play word sudoku with you.', nasil: "Install the app and you'll be added as friends when it opens.",
+      nasilIos: 'Install the app, then enter this code under Leaderboard → Friends.', ios: 'Download on the App Store', play: 'Get it on Google Play', kopya: 'Copy code',
+      not: 'Already have the app and still landed here? Open it and enter the code under Leaderboard → Friends.', yok: 'Code not found', tamam: 'Copied'},
+    es: {title: 'Invitación a Harf Sudoku', bas: 'Te han invitado a Harf Sudoku', giris: 'Un amigo quiere jugar contigo al sudoku de palabras.', nasil: 'Instala la app y seréis amigos al abrirla.',
+      nasilIos: 'Instala la app y luego escribe este código en Clasificación → Amigos.', ios: 'Descargar en el App Store', play: 'Descargar en Google Play', kopya: 'Copiar código',
+      not: '¿Ya tienes la app y has llegado aquí? Ábrela y escribe el código en Clasificación → Amigos.', yok: 'Código no encontrado', tamam: 'Copiado'}
+  }[dil];
+  document.documentElement.lang = dil;
+  if (M.title) document.title = M.title;
+  for (const i of ['bas', 'giris', 'nasil', 'ios', 'play', 'kopya', 'not']) if (M[i]) $(i).textContent = M[i];
+
   const k = (new URLSearchParams(location.search).get('k') || '').toUpperCase();
   const gecerli = /^HS-[A-Z0-9]{6}$/.test(k);
-  document.getElementById('kod').textContent = gecerli ? k : 'Kod bulunamadı';
+  $('kod').textContent = gecerli ? k : M.yok;
   if (gecerli) {
     // Play Install Referrer: kurulumdan sonra uygulama bu kodu okuyup arkadaşlığı otomatik kurar
     const ref = encodeURIComponent(`utm_source=davet&utm_medium=link&davet=${k}`);
-    document.getElementById('play').href = `https://play.google.com/store/apps/details?id=com.livrino.harfsudoku&referrer=${ref}`;
+    $('play').href = `https://play.google.com/store/apps/details?id=com.livrino.harfsudoku&referrer=${ref}`;
   }
-  document.getElementById('kopya').onclick = async e => {
-    try { await navigator.clipboard.writeText(k); e.target.textContent = 'Kopyalandı'; } catch { e.target.textContent = k; }
+  // iPhone/iPad: App Store kurulumdan sonra kodu taşımaz; oyuncu kodu uygulamada kendisi girer
+  if (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
+    $('play').hidden = true; $('ios').hidden = false; $('nasil').textContent = M.nasilIos;
+  }
+  $('kopya').onclick = async e => {
+    try { await navigator.clipboard.writeText(k); e.target.textContent = M.tamam; } catch { e.target.textContent = k; }
   };
 }
 </script>
